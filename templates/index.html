@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kids Learning Hub 🌴</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div id="app">
+
+    <!-- ── App Header ───────────────────────────────────────────── -->
+    <header class="app-header">
+      <h1>🌴 Kids Learning Hub</h1>
+      <div class="subtitle">Learn, play, and explore! 🌟</div>
+    </header>
+
+    <!-- ── View: Profile Picker ─────────────────────────────────── -->
+    <div id="profile-picker" class="view">
+      <h2>Who's playing today?</h2>
+      <div id="profile-cards" class="profile-cards">
+        <!-- Profile cards injected by hub.js -->
+      </div>
+    </div>
+
+    <!-- ── View: Game Hub ───────────────────────────────────────── -->
+    <div id="hub" class="view">
+      <div class="hub-header">
+        <div id="hub-greeting" class="hub-greeting">Hi there! 👋</div>
+        <button id="btn-switch-profile" class="btn-switch-profile">Switch Profile 🔄</button>
+      </div>
+      <div class="hub-title">Choose a game to play:</div>
+      <div id="game-tiles" class="game-tiles">
+        <!-- Game tiles injected by hub.js -->
+      </div>
+    </div>
+
+    <!-- ── View: Game Container ─────────────────────────────────── -->
+    <div id="game-container" class="view">
+      <!-- Active game module renders here -->
+    </div>
+
+  </div>
+
+  <!-- Game scripts loaded before hub so hub.js can reference them -->
+  <script src="/static/games/number-quest.js"></script>
+  <script src="/static/hub.js"></script>
+</body>
+</html>
