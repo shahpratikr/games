@@ -18,8 +18,7 @@ const NumberQuestGame = (function () {
   let _currentQuestion = null;
   let _listeners = [];    // [{el, type, fn}] for cleanup
 
-  const TOTAL_TILES = 12;   // indices 0..11; tile 0 = start, tile 11 = finish
-  const MAX_WRONG_BEFORE_SKIP = 3;
+  const TOTAL_TILES = 21;   // indices 0..20; tile 0 = start, tile 20 = finish (20 questions to complete)
 
   function shuffle(arr) {
     for (let i = arr.length - 1; i > 0; i--) {
@@ -30,7 +29,7 @@ const NumberQuestGame = (function () {
   }
   let _wrongStreak = 0;
 
-  const TILE_EMOJIS = ['🏕️', '🌿', '🍃', '🌺', '🦋', '🐸', '🌴', '🍌', '🐒', '🌟', '⭐', '🏆'];
+  const TILE_EMOJIS = ['🏕️', '🌿', '🍃', '🌺', '🦋', '🐸', '🌴', '🍌', '🐒', '🌟', '⭐', '✨', '🎯', '🎪', '🎨', '🎭', '🎸', '🎺', '🎻', '🎼', '🏆'];
 
   // ── Module Interface ───────────────────────────────────────────────────────
 
@@ -228,12 +227,6 @@ const NumberQuestGame = (function () {
     feedbackEl.className = 'nq-feedback';
     panel.appendChild(feedbackEl);
 
-    // Skip hint after too many wrong attempts (shown after first wrong)
-    const skipHintEl = document.createElement('div');
-    skipHintEl.id = 'nq-skip-hint';
-    skipHintEl.style.cssText = 'font-size:0.9rem;color:#888;margin-top:10px;min-height:24px;';
-    panel.appendChild(skipHintEl);
-
     return panel;
   }
 
@@ -293,29 +286,8 @@ const NumberQuestGame = (function () {
           b.classList.remove('wrong-flash');
         });
         feedbackEl.textContent = '';
-
-        if (_wrongStreak >= MAX_WRONG_BEFORE_SKIP) {
-          const skipHint = document.getElementById('nq-skip-hint');
-          if (skipHint) {
-            skipHint.innerHTML = `<button id="nq-skip-btn" style="background:#c48c3e;color:white;border:none;border-radius:8px;padding:8px 18px;font-size:0.95rem;cursor:pointer;min-height:44px;">Skip this question ➡️</button>`;
-            const skipBtn = document.getElementById('nq-skip-btn');
-            if (skipBtn) {
-              skipBtn.addEventListener('click', handleSkip);
-            }
-          }
-        }
       }, 900);
     }
-  }
-
-  function handleSkip() {
-    // Mark question used, pick a new one, stay on same tile
-    if (_currentQuestion) {
-      _usedQuestionIds.add(_currentQuestion.id);
-    }
-    _currentQuestion = null;
-    _wrongStreak = 0;
-    render();
   }
 
   // ── Progress API ───────────────────────────────────────────────────────────
