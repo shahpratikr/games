@@ -28,5 +28,15 @@
   { "id": "e027", "type": "shape", "prompt": "A clock face is shaped like a...?", "visual": "🕐", "answerOptions": ["circle", "triangle", "square"], "correct": "circle" },
   { "id": "e028", "type": "color", "prompt": "What color is 🍋?", "visual": "🍋", "answerOptions": ["red", "yellow", "green"], "correct": "yellow" },
   { "id": "e029", "type": "count", "prompt": "How many 🦜 parrots?", "visual": "🦜🦜🦜", "answerOptions": [2, 3, 4], "correct": 3 },
-  { "id": "e030", "type": "count", "prompt": "How many 🐞 ladybugs?", "visual": "🐞🐞🐞🐞🐞", "answerOptions": [4, 5, 6], "correct": 5 }
+  { "id": "e030", "type": "count", "prompt": "How many 🐞 ladybugs?", "visual": "🐞🐞🐞🐞🐞", "answerOptions": [4, 5, 6], "correct": 5 },
+  { "id": "e031", "type": "count", "prompt": "How many 🍇 grapes?", "visual": "🍇🍇🍇🍇🍇🍇🍇", "answerOptions": [6, 7, 8], "correct": 7 },
+  { "id": "e032", "type": "count", "prompt": "How many 🐦 birds?", "visual": "🐦🐦🐦🐦🐦🐦🐦🐦🐦", "answerOptions": [8, 9, 10], "correct": 9 },
+  { "id": "e033", "type": "count", "prompt": "How many 🐢 turtles?", "visual": "🐢🐢🐢🐢🐢🐢🐢🐢🐢🐢", "answerOptions": [9, 10, 11], "correct": 10 },
+  { "id": "e034", "type": "shape", "prompt": "A book is shaped like a...?", "visual": "📖", "answerOptions": ["circle", "triangle", "square"], "correct": "square" },
+  { "id": "e035", "type": "shape", "prompt": "A slice of watermelon is shaped like a...?", "visual": "🍉", "answerOptions": ["circle", "triangle", "square"], "correct": "triangle" },
+  { "id": "e036", "type": "color", "prompt": "What color is 🍇?", "visual": "🍇", "answerOptions": ["purple", "yellow", "green"], "correct": "purple" },
+  { "id": "e037", "type": "color", "prompt": "What color is 🍊?", "visual": "🍊", "answerOptions": ["orange", "red", "yellow"], "correct": "orange" },
+  { "id": "e038", "type": "more", "prompt": "Which group has MORE?", "visual": "Group A: 🐦🐦🐦🐦🐦🐦🐦🐦  vs  Group B: 🐦🐦🐦🐦", "answerOptions": ["Group A", "Group B", "Same"], "correct": "Group A" },
+  { "id": "e039", "type": "less", "prompt": "Which group has LESS?", "visual": "Group A: 🍇🍇🍇🍇🍇  vs  Group B: 🍇🍇🍇", "answerOptions": ["Group A", "Group B", "Same"], "correct": "Group B" },
+  { "id": "e040", "type": "count", "prompt": "How many 🦖 dinosaurs?", "visual": "🦖🦖🦖🦖🦖🦖", "answerOptions": [5, 6, 7], "correct": 6 }
 ]

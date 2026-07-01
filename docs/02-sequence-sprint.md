@@ -51,5 +51,5 @@ Number Quest gates *progress* on correctness (mastery-oriented, slower pace, nar
 - [ ] Played end-to-end by both kids at least once
 
 ## Open Decisions
-- Fixed-count session (recommended: 10 questions) vs. timer-based — pick fixed-count for v1 simplicity.
+- Fixed-count session (recommended: 40 questions) vs. timer-based — pick fixed-count for v1 simplicity.
 - Streak bonus / visual flourish for consecutive correct answers — nice-to-have, not required for v1 acceptance.

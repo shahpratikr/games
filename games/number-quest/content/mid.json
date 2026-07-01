@@ -4,7 +4,7 @@
   { "id": "m003", "type": "word_problem", "prompt": "Maya collects 234 🌟 stars in a jar. She adds 156 more. How many stars does she have?", "answerOptions": [390, 389, 395], "correct": 390 },
   { "id": "m004", "type": "arithmetic", "prompt": "245 + 178 = ?", "answerOptions": [413, 423, 438], "correct": 423 },
   { "id": "m005", "type": "arithmetic", "prompt": "512 - 247 = ?", "answerOptions": [255, 265, 285], "correct": 265 },
-  { "id": "m006", "type": "arithmetic", "prompt": "189 + 234 = ?", "answerOptions": [413, 423, 438], "correct": 423 },
+  { "id": "m006", "type": "arithmetic", "prompt": "298 + 156 = ?", "answerOptions": [444, 454, 464], "correct": 454 },
   { "id": "m007", "type": "word_problem", "prompt": "A basket has 378 🍓 strawberries. Kids eat 145. How many are left?", "answerOptions": [233, 234, 240], "correct": 233 },
   { "id": "m008", "type": "arithmetic", "prompt": "456 - 189 = ?", "answerOptions": [247, 267, 277], "correct": 267 },
   { "id": "m009", "type": "word_problem", "prompt": "Tom counts 234 🦋 butterflies in the morning and 156 in the afternoon. How many butterflies in total?", "answerOptions": [390, 391, 400], "correct": 390 },
@@ -28,5 +28,15 @@
   { "id": "m027", "type": "comparison", "prompt": "Which is smaller? 234 or 243?", "visual": "234 vs 243", "answerOptions": [234, 243, "Equal"], "correct": 234 },
   { "id": "m028", "type": "arithmetic", "prompt": "678 - 234 = ?", "answerOptions": [414, 444, 464], "correct": 444 },
   { "id": "m029", "type": "word_problem", "prompt": "Three teams score 189 points, 267 points, and 134 points. What is the total?", "answerOptions": [590, 591, 600], "correct": 590 },
-  { "id": "m030", "type": "comparison", "prompt": "Which is greater? 512 or 521?", "visual": "512 vs 521", "answerOptions": [512, 521, "Equal"], "correct": 521 }
+  { "id": "m030", "type": "comparison", "prompt": "Which is greater? 512 or 521?", "visual": "512 vs 521", "answerOptions": [512, 521, "Equal"], "correct": 521 },
+  { "id": "m031", "type": "word_problem", "prompt": "A library has 342 📚 books. It receives 178 more. How many books now?", "answerOptions": [510, 520, 530], "correct": 520 },
+  { "id": "m032", "type": "arithmetic", "prompt": "623 - 348 = ?", "answerOptions": [265, 275, 285], "correct": 275 },
+  { "id": "m033", "type": "triple_addition", "prompt": "145 + 267 + 198 = ?", "answerOptions": [600, 610, 620], "correct": 610 },
+  { "id": "m034", "type": "comparison", "prompt": "Which is smaller? 456 or 465?", "visual": "456 vs 465", "answerOptions": [456, 465, "Equal"], "correct": 456 },
+  { "id": "m035", "type": "word_problem", "prompt": "A garden has 289 🌷 tulips. 123 more bloom. How many tulips are there in total?", "answerOptions": [402, 412, 422], "correct": 412 },
+  { "id": "m036", "type": "arithmetic", "prompt": "789 - 456 = ?", "answerOptions": [323, 333, 343], "correct": 333 },
+  { "id": "m037", "type": "word_problem", "prompt": "Three classes have 145, 189, and 212 students. How many students are there in total?", "answerOptions": [536, 546, 556], "correct": 546 },
+  { "id": "m038", "type": "comparison", "prompt": "Which is greater? 678 or 687?", "visual": "678 vs 687", "answerOptions": [678, 687, "Equal"], "correct": 687 },
+  { "id": "m039", "type": "triple_addition", "prompt": "176 + 289 + 154 = ?", "answerOptions": [609, 619, 629], "correct": 619 },
+  { "id": "m040", "type": "word_problem", "prompt": "A farm has 612 🐔 chickens. 245 are sold. How many chickens remain?", "answerOptions": [357, 367, 377], "correct": 367 }
 ]

@@ -176,6 +176,46 @@ def post_progress():
     return jsonify(dict(row))
 
 
+@app.route("/api/progress/session", methods=["POST"])
+def post_progress_session():
+    data = request.get_json()
+    if not data:
+        return jsonify({"error": "No JSON body"}), 400
+
+    profile_id = data.get("profile_id")
+    game_id = data.get("game_id")
+    correct = data.get("correct")
+    total = data.get("total")
+    level_reached = data.get("level_reached", 0)
+
+    if profile_id is None or game_id is None or correct is None or total is None:
+        return jsonify({"error": "profile_id, game_id, correct and total are required"}), 400
+
+    now = datetime.utcnow().isoformat()
+    conn = get_db()
+    conn.execute(
+        """
+        INSERT INTO progress (profile_id, game_id, attempts, correct, incorrect, level_reached, last_played)
+        VALUES (?, ?, ?, ?, ?, ?, ?)
+        ON CONFLICT(profile_id, game_id) DO UPDATE SET
+            attempts = excluded.attempts,
+            correct = excluded.correct,
+            incorrect = excluded.incorrect,
+            level_reached = excluded.level_reached,
+            last_played = excluded.last_played
+        """,
+        (profile_id, game_id, total, correct, total - correct, level_reached, now),
+    )
+    conn.commit()
+
+    row = conn.execute(
+        "SELECT * FROM progress WHERE profile_id = ? AND game_id = ?",
+        (profile_id, game_id),
+    ).fetchone()
+    conn.close()
+    return jsonify(dict(row))
+
+
 @app.route("/api/progress/reset", methods=["POST"])
 def reset_progress():
     data = request.get_json()

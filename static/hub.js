@@ -205,7 +205,8 @@
     gameTilesEl.innerHTML = '';
 
     const games = [
-      { id: 'number-quest', name: 'Number Quest', icon: '🌴' }
+      { id: 'number-quest', name: 'Number Quest', icon: '🌴' },
+      { id: 'sequence-sprint', name: 'Sequence Sprint', icon: '⚡' }
     ];
 
     games.forEach(game => {
@@ -246,6 +247,15 @@
         window.showHub(activeProfile.id);
       });
       NumberQuestGame.init(activeProfile.id, activeProfile.difficulty_tier, gameContainerView);
+    } else if (gameId === 'sequence-sprint') {
+      if (typeof SequenceSprintGame === 'undefined') {
+        gameContainerView.innerHTML = '<p style="color:white;padding:40px;text-align:center;">Game script not loaded.</p>';
+        return;
+      }
+      SequenceSprintGame.onExit(() => {
+        window.showHub(activeProfile.id);
+      });
+      SequenceSprintGame.init(activeProfile.id, activeProfile.difficulty_tier, gameContainerView);
     }
   }
 
