@@ -218,6 +218,38 @@ html, body {
   line-height: 1.5;
 }
 
+.game-tile-wrapper {
+  position: relative;
+}
+
+.game-reset-btn {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 32px;
+  height: 32px;
+  background: rgba(46, 125, 50, 0.85);
+  border: none;
+  border-radius: 50%;
+  font-size: 1.2rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.15s, transform 0.15s;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.25);
+}
+
+.game-reset-btn:hover, .game-reset-btn:focus {
+  background: var(--jungle-green);
+  transform: scale(1.15);
+  outline: none;
+}
+
+.game-reset-btn:active {
+  transform: scale(0.95);
+}
+
 /* ===== Game Container ===== */
 #game-container {
   background: rgba(255,255,255,0.07);
@@ -963,6 +995,25 @@ html, body {
   gap: 16px;
   justify-content: center;
   flex-wrap: wrap;
+}
+
+/* ===== Word Forest Game ===== */
+.wf-wrapper {
+  font-family: inherit;
+}
+
+.wf-panel {
+  background: linear-gradient(160deg, var(--jungle-earth) 0%, #e8f5e0 100%);
+  border-color: var(--jungle-green);
+}
+
+.wf-answer-btn {
+  background: var(--jungle-brown-light);
+  border-color: var(--jungle-brown);
+}
+
+.wf-answer-btn:hover, .wf-answer-btn:focus {
+  background: var(--jungle-green-light);
 }
 
 /* ===== Responsive ===== */

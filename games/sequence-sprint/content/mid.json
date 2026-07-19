@@ -1,42 +1,1038 @@
 [
-  { "id": "m001", "type": "pattern", "sequence": [2, 4, 6, 8], "answerOptions": [9, 10, 11], "correct": 10 },
-  { "id": "m002", "type": "odd_even", "sequence": [1, 3, 5], "answerOptions": [6, 7, 8], "correct": 7 },
-  { "id": "m003", "type": "pattern", "sequence": [5, 10, 15, 20], "answerOptions": [24, 25, 26], "correct": 25 },
-  { "id": "m004", "type": "pattern", "sequence": [10, 20, 30, 40], "answerOptions": [45, 50, 55], "correct": 50 },
-  { "id": "m005", "type": "pattern", "sequence": [2, 4, 8, 16], "answerOptions": [24, 32, 30], "correct": 32 },
-  { "id": "m006", "type": "decreasing", "sequence": [20, 18, 16, 14], "answerOptions": [10, 12, 13], "correct": 12 },
-  { "id": "m007", "type": "pattern", "sequence": [3, 6, 9, 12], "answerOptions": [14, 15, 16], "correct": 15 },
-  { "id": "m008", "type": "decreasing", "sequence": [100, 90, 80, 70], "answerOptions": [60, 65, 50], "correct": 60 },
-  { "id": "m009", "type": "pattern", "sequence": [1, 4, 7, 10], "answerOptions": [12, 13, 14], "correct": 13 },
-  { "id": "m010", "type": "pattern", "sequence": [2, 3, 5, 8], "answerOptions": [11, 12, 13], "correct": 13 },
-  { "id": "m011", "type": "decreasing", "sequence": [9, 7, 5, 3], "answerOptions": [0, 1, 2], "correct": 1 },
-  { "id": "m012", "type": "pattern", "sequence": [6, 12, 18, 24], "answerOptions": [28, 30, 32], "correct": 30 },
-  { "id": "m013", "type": "pattern", "sequence": [0, 5, 10, 15], "answerOptions": [18, 20, 22], "correct": 20 },
-  { "id": "m014", "type": "pattern", "sequence": [2, 5, 3, 6, 4], "answerOptions": [7, 8, 9], "correct": 7 },
-  { "id": "m015", "type": "pattern", "sequence": [1, 2, 4, 8], "answerOptions": [12, 16, 20], "correct": 16 },
-  { "id": "m016", "type": "decreasing", "sequence": [15, 12, 9, 6], "answerOptions": [2, 3, 4], "correct": 3 },
-  { "id": "m017", "type": "pattern", "sequence": [4, 8, 12, 16], "answerOptions": [18, 20, 22], "correct": 20 },
-  { "id": "m018", "type": "pattern", "sequence": [2, 4, 6, 8, 10], "answerOptions": [11, 12, 13], "correct": 12 },
-  { "id": "m019", "type": "odd_even", "sequence": [2, 4, 6], "answerOptions": [7, 8, 9], "correct": 8 },
-  { "id": "m020", "type": "odd_even", "sequence": [11, 13, 15], "answerOptions": [16, 17, 18], "correct": 17 },
-  { "id": "m021", "type": "pattern", "sequence": [3, 6, 9, 12, 15], "answerOptions": [16, 18, 20], "correct": 18 },
-  { "id": "m022", "type": "pattern", "sequence": [7, 14, 21, 28], "answerOptions": [32, 35, 36], "correct": 35 },
-  { "id": "m023", "type": "pattern", "sequence": [8, 16, 24, 32], "answerOptions": [38, 40, 42], "correct": 40 },
-  { "id": "m024", "type": "pattern", "sequence": [9, 18, 27, 36], "answerOptions": [42, 44, 45], "correct": 45 },
-  { "id": "m025", "type": "decreasing", "sequence": [50, 45, 40, 35], "answerOptions": [28, 30, 32], "correct": 30 },
-  { "id": "m026", "type": "decreasing", "sequence": [30, 27, 24, 21], "answerOptions": [16, 18, 19], "correct": 18 },
-  { "id": "m027", "type": "pattern", "sequence": [1, 1, 2, 3, 5], "answerOptions": [7, 8, 9], "correct": 8 },
-  { "id": "m028", "type": "pattern", "sequence": [1, 4, 9, 16], "answerOptions": [20, 25, 30], "correct": 25 },
-  { "id": "m029", "type": "pattern", "sequence": [5, 8, 11, 14], "answerOptions": [16, 17, 18], "correct": 17 },
-  { "id": "m030", "type": "pattern", "sequence": [10, 15, 20, 25], "answerOptions": [28, 30, 32], "correct": 30 },
-  { "id": "m031", "type": "decreasing", "sequence": [40, 36, 32, 28], "answerOptions": [22, 24, 26], "correct": 24 },
-  { "id": "m032", "type": "pattern", "sequence": [12, 10, 14, 12, 16], "answerOptions": [14, 18, 20], "correct": 14 },
-  { "id": "m033", "type": "odd_even", "sequence": [4, 8, 12], "answerOptions": [14, 16, 18], "correct": 16 },
-  { "id": "m034", "type": "odd_even", "sequence": [21, 23, 25], "answerOptions": [26, 27, 28], "correct": 27 },
-  { "id": "m035", "type": "pattern", "sequence": [100, 90, 80, 70], "answerOptions": [50, 60, 65], "correct": 60 },
-  { "id": "m036", "type": "pattern", "sequence": [2, 6, 10, 14], "answerOptions": [16, 18, 20], "correct": 18 },
-  { "id": "m037", "type": "decreasing", "sequence": [60, 55, 50, 45], "answerOptions": [35, 40, 42], "correct": 40 },
-  { "id": "m038", "type": "pattern", "sequence": [3, 9, 27, 81], "answerOptions": [162, 243, 200], "correct": 243 },
-  { "id": "m039", "type": "pattern", "sequence": [11, 22, 33, 44], "answerOptions": [50, 55, 60], "correct": 55 },
-  { "id": "m040", "type": "decreasing", "sequence": [25, 20, 15, 10], "answerOptions": [0, 5, 8], "correct": 5 }
+  {
+    "id": "m001",
+    "type": "pattern",
+    "sequence": [
+      2,
+      4,
+      6,
+      8
+    ],
+    "answerOptions": [
+      9,
+      10,
+      11
+    ],
+    "correct": 10
+  },
+  {
+    "id": "m002",
+    "type": "odd_even",
+    "sequence": [
+      1,
+      3,
+      5
+    ],
+    "answerOptions": [
+      6,
+      7,
+      8
+    ],
+    "correct": 7
+  },
+  {
+    "id": "m003",
+    "type": "pattern",
+    "sequence": [
+      5,
+      10,
+      15,
+      20
+    ],
+    "answerOptions": [
+      24,
+      25,
+      26
+    ],
+    "correct": 25
+  },
+  {
+    "id": "m004",
+    "type": "pattern",
+    "sequence": [
+      10,
+      20,
+      30,
+      40
+    ],
+    "answerOptions": [
+      45,
+      50,
+      55
+    ],
+    "correct": 50
+  },
+  {
+    "id": "m005",
+    "type": "pattern",
+    "sequence": [
+      2,
+      4,
+      8,
+      16
+    ],
+    "answerOptions": [
+      24,
+      32,
+      30
+    ],
+    "correct": 32
+  },
+  {
+    "id": "m006",
+    "type": "decreasing",
+    "sequence": [
+      20,
+      18,
+      16,
+      14
+    ],
+    "answerOptions": [
+      10,
+      12,
+      13
+    ],
+    "correct": 12
+  },
+  {
+    "id": "m007",
+    "type": "pattern",
+    "sequence": [
+      3,
+      6,
+      9,
+      12
+    ],
+    "answerOptions": [
+      14,
+      15,
+      16
+    ],
+    "correct": 15
+  },
+  {
+    "id": "m008",
+    "type": "decreasing",
+    "sequence": [
+      100,
+      90,
+      80,
+      70
+    ],
+    "answerOptions": [
+      60,
+      65,
+      50
+    ],
+    "correct": 60
+  },
+  {
+    "id": "m009",
+    "type": "pattern",
+    "sequence": [
+      1,
+      4,
+      7,
+      10
+    ],
+    "answerOptions": [
+      12,
+      13,
+      14
+    ],
+    "correct": 13
+  },
+  {
+    "id": "m010",
+    "type": "pattern",
+    "sequence": [
+      2,
+      3,
+      5,
+      8
+    ],
+    "answerOptions": [
+      11,
+      12,
+      13
+    ],
+    "correct": 13
+  },
+  {
+    "id": "m011",
+    "type": "decreasing",
+    "sequence": [
+      9,
+      7,
+      5,
+      3
+    ],
+    "answerOptions": [
+      0,
+      1,
+      2
+    ],
+    "correct": 1
+  },
+  {
+    "id": "m012",
+    "type": "pattern",
+    "sequence": [
+      6,
+      12,
+      18,
+      24
+    ],
+    "answerOptions": [
+      28,
+      30,
+      32
+    ],
+    "correct": 30
+  },
+  {
+    "id": "m013",
+    "type": "pattern",
+    "sequence": [
+      0,
+      5,
+      10,
+      15
+    ],
+    "answerOptions": [
+      18,
+      20,
+      22
+    ],
+    "correct": 20
+  },
+  {
+    "id": "m014",
+    "type": "pattern",
+    "sequence": [
+      2,
+      5,
+      3,
+      6,
+      4
+    ],
+    "answerOptions": [
+      7,
+      8,
+      9
+    ],
+    "correct": 7
+  },
+  {
+    "id": "m015",
+    "type": "pattern",
+    "sequence": [
+      1,
+      2,
+      4,
+      8
+    ],
+    "answerOptions": [
+      12,
+      16,
+      20
+    ],
+    "correct": 16
+  },
+  {
+    "id": "m016",
+    "type": "decreasing",
+    "sequence": [
+      15,
+      12,
+      9,
+      6
+    ],
+    "answerOptions": [
+      2,
+      3,
+      4
+    ],
+    "correct": 3
+  },
+  {
+    "id": "m017",
+    "type": "pattern",
+    "sequence": [
+      4,
+      8,
+      12,
+      16
+    ],
+    "answerOptions": [
+      19,
+      20,
+      22
+    ],
+    "correct": 20
+  },
+  {
+    "id": "m018",
+    "type": "pattern",
+    "sequence": [
+      2,
+      4,
+      6,
+      8,
+      10
+    ],
+    "answerOptions": [
+      11,
+      12,
+      14
+    ],
+    "correct": 12
+  },
+  {
+    "id": "m019",
+    "type": "odd_even",
+    "sequence": [
+      2,
+      4,
+      6
+    ],
+    "answerOptions": [
+      6,
+      8,
+      9
+    ],
+    "correct": 8
+  },
+  {
+    "id": "m020",
+    "type": "odd_even",
+    "sequence": [
+      11,
+      13,
+      15
+    ],
+    "answerOptions": [
+      16,
+      17,
+      18
+    ],
+    "correct": 17
+  },
+  {
+    "id": "m021",
+    "type": "pattern",
+    "sequence": [
+      3,
+      6,
+      9,
+      12,
+      15
+    ],
+    "answerOptions": [
+      16,
+      18,
+      20
+    ],
+    "correct": 18
+  },
+  {
+    "id": "m022",
+    "type": "pattern",
+    "sequence": [
+      7,
+      14,
+      21,
+      28
+    ],
+    "answerOptions": [
+      32,
+      35,
+      36
+    ],
+    "correct": 35
+  },
+  {
+    "id": "m023",
+    "type": "pattern",
+    "sequence": [
+      8,
+      16,
+      24,
+      32
+    ],
+    "answerOptions": [
+      38,
+      40,
+      42
+    ],
+    "correct": 40
+  },
+  {
+    "id": "m024",
+    "type": "pattern",
+    "sequence": [
+      9,
+      18,
+      27,
+      36
+    ],
+    "answerOptions": [
+      42,
+      44,
+      45
+    ],
+    "correct": 45
+  },
+  {
+    "id": "m025",
+    "type": "decreasing",
+    "sequence": [
+      50,
+      45,
+      40,
+      35
+    ],
+    "answerOptions": [
+      29,
+      30,
+      32
+    ],
+    "correct": 30
+  },
+  {
+    "id": "m026",
+    "type": "decreasing",
+    "sequence": [
+      30,
+      27,
+      24,
+      21
+    ],
+    "answerOptions": [
+      16,
+      18,
+      19
+    ],
+    "correct": 18
+  },
+  {
+    "id": "m027",
+    "type": "pattern",
+    "sequence": [
+      1,
+      1,
+      2,
+      3,
+      5
+    ],
+    "answerOptions": [
+      7,
+      8,
+      10
+    ],
+    "correct": 8
+  },
+  {
+    "id": "m028",
+    "type": "pattern",
+    "sequence": [
+      1,
+      4,
+      9,
+      16
+    ],
+    "answerOptions": [
+      20,
+      25,
+      30
+    ],
+    "correct": 25
+  },
+  {
+    "id": "m029",
+    "type": "pattern",
+    "sequence": [
+      5,
+      8,
+      11,
+      14
+    ],
+    "answerOptions": [
+      15,
+      17,
+      18
+    ],
+    "correct": 17
+  },
+  {
+    "id": "m030",
+    "type": "pattern",
+    "sequence": [
+      10,
+      15,
+      20,
+      25
+    ],
+    "answerOptions": [
+      28,
+      30,
+      31
+    ],
+    "correct": 30
+  },
+  {
+    "id": "m031",
+    "type": "decreasing",
+    "sequence": [
+      40,
+      36,
+      32,
+      28
+    ],
+    "answerOptions": [
+      22,
+      24,
+      26
+    ],
+    "correct": 24
+  },
+  {
+    "id": "m032",
+    "type": "pattern",
+    "sequence": [
+      12,
+      10,
+      14,
+      12,
+      16
+    ],
+    "answerOptions": [
+      14,
+      18,
+      20
+    ],
+    "correct": 14
+  },
+  {
+    "id": "m033",
+    "type": "odd_even",
+    "sequence": [
+      4,
+      8,
+      12
+    ],
+    "answerOptions": [
+      14,
+      16,
+      18
+    ],
+    "correct": 16
+  },
+  {
+    "id": "m034",
+    "type": "odd_even",
+    "sequence": [
+      21,
+      23,
+      25
+    ],
+    "answerOptions": [
+      26,
+      27,
+      28
+    ],
+    "correct": 27
+  },
+  {
+    "id": "m035",
+    "type": "decreasing",
+    "sequence": [
+      81,
+      72,
+      63,
+      54
+    ],
+    "answerOptions": [
+      40,
+      45,
+      48
+    ],
+    "correct": 45
+  },
+  {
+    "id": "m036",
+    "type": "pattern",
+    "sequence": [
+      2,
+      6,
+      10,
+      14
+    ],
+    "answerOptions": [
+      16,
+      18,
+      21
+    ],
+    "correct": 18
+  },
+  {
+    "id": "m037",
+    "type": "decreasing",
+    "sequence": [
+      60,
+      55,
+      50,
+      45
+    ],
+    "answerOptions": [
+      35,
+      40,
+      42
+    ],
+    "correct": 40
+  },
+  {
+    "id": "m038",
+    "type": "pattern",
+    "sequence": [
+      3,
+      9,
+      27,
+      81
+    ],
+    "answerOptions": [
+      162,
+      243,
+      200
+    ],
+    "correct": 243
+  },
+  {
+    "id": "m039",
+    "type": "pattern",
+    "sequence": [
+      11,
+      22,
+      33,
+      44
+    ],
+    "answerOptions": [
+      50,
+      55,
+      60
+    ],
+    "correct": 55
+  },
+  {
+    "id": "m040",
+    "type": "decreasing",
+    "sequence": [
+      25,
+      20,
+      15,
+      10
+    ],
+    "answerOptions": [
+      0,
+      5,
+      8
+    ],
+    "correct": 5
+  },
+  {
+    "id": "m041",
+    "type": "pattern",
+    "sequence": [
+      13,
+      26,
+      39,
+      52
+    ],
+    "answerOptions": [
+      60,
+      63,
+      65
+    ],
+    "correct": 65
+  },
+  {
+    "id": "m042",
+    "type": "decreasing",
+    "sequence": [
+      95,
+      85,
+      75,
+      65
+    ],
+    "answerOptions": [
+      50,
+      55,
+      58
+    ],
+    "correct": 55
+  },
+  {
+    "id": "m043",
+    "type": "pattern",
+    "sequence": [
+      4,
+      9,
+      14,
+      19
+    ],
+    "answerOptions": [
+      22,
+      24,
+      25
+    ],
+    "correct": 24
+  },
+  {
+    "id": "m044",
+    "type": "odd_even",
+    "sequence": [
+      6,
+      12,
+      18
+    ],
+    "answerOptions": [
+      20,
+      22,
+      24
+    ],
+    "correct": 24
+  },
+  {
+    "id": "m045",
+    "type": "pattern",
+    "sequence": [
+      14,
+      21,
+      28,
+      35
+    ],
+    "answerOptions": [
+      40,
+      42,
+      44
+    ],
+    "correct": 42
+  },
+  {
+    "id": "m046",
+    "type": "decreasing",
+    "sequence": [
+      88,
+      77,
+      66,
+      55
+    ],
+    "answerOptions": [
+      40,
+      44,
+      46
+    ],
+    "correct": 44
+  },
+  {
+    "id": "m047",
+    "type": "pattern",
+    "sequence": [
+      2,
+      7,
+      12,
+      17
+    ],
+    "answerOptions": [
+      20,
+      22,
+      23
+    ],
+    "correct": 22
+  },
+  {
+    "id": "m048",
+    "type": "pattern",
+    "sequence": [
+      5,
+      15,
+      25,
+      35
+    ],
+    "answerOptions": [
+      41,
+      45,
+      48
+    ],
+    "correct": 45
+  },
+  {
+    "id": "m049",
+    "type": "odd_even",
+    "sequence": [
+      7,
+      14,
+      21
+    ],
+    "answerOptions": [
+      26,
+      28,
+      30
+    ],
+    "correct": 28
+  },
+  {
+    "id": "m050",
+    "type": "decreasing",
+    "sequence": [
+      72,
+      64,
+      56,
+      48
+    ],
+    "answerOptions": [
+      36,
+      40,
+      42
+    ],
+    "correct": 40
+  },
+  {
+    "id": "m051",
+    "type": "pattern",
+    "sequence": [
+      16,
+      24,
+      32,
+      40
+    ],
+    "answerOptions": [
+      44,
+      48,
+      50
+    ],
+    "correct": 48
+  },
+  {
+    "id": "m052",
+    "type": "pattern",
+    "sequence": [
+      2,
+      10,
+      18,
+      26
+    ],
+    "answerOptions": [
+      30,
+      34,
+      36
+    ],
+    "correct": 34
+  },
+  {
+    "id": "m053",
+    "type": "decreasing",
+    "sequence": [
+      63,
+      54,
+      45,
+      36
+    ],
+    "answerOptions": [
+      24,
+      27,
+      30
+    ],
+    "correct": 27
+  },
+  {
+    "id": "m054",
+    "type": "pattern",
+    "sequence": [
+      1,
+      3,
+      6,
+      10
+    ],
+    "answerOptions": [
+      13,
+      15,
+      16
+    ],
+    "correct": 15
+  },
+  {
+    "id": "m055",
+    "type": "odd_even",
+    "sequence": [
+      10,
+      20,
+      30
+    ],
+    "answerOptions": [
+      36,
+      38,
+      40
+    ],
+    "correct": 40
+  },
+  {
+    "id": "m056",
+    "type": "pattern",
+    "sequence": [
+      6,
+      11,
+      16,
+      21
+    ],
+    "answerOptions": [
+      24,
+      26,
+      28
+    ],
+    "correct": 26
+  },
+  {
+    "id": "m057",
+    "type": "decreasing",
+    "sequence": [
+      110,
+      100,
+      90,
+      80
+    ],
+    "answerOptions": [
+      65,
+      70,
+      75
+    ],
+    "correct": 70
+  },
+  {
+    "id": "m058",
+    "type": "pattern",
+    "sequence": [
+      4,
+      12,
+      20,
+      28
+    ],
+    "answerOptions": [
+      32,
+      36,
+      38
+    ],
+    "correct": 36
+  },
+  {
+    "id": "m059",
+    "type": "pattern",
+    "sequence": [
+      17,
+      26,
+      35,
+      44
+    ],
+    "answerOptions": [
+      50,
+      53,
+      56
+    ],
+    "correct": 53
+  },
+  {
+    "id": "m060",
+    "type": "odd_even",
+    "sequence": [
+      3,
+      9,
+      15
+    ],
+    "answerOptions": [
+      18,
+      20,
+      21
+    ],
+    "correct": 21
+  },
+  {
+    "id": "m061",
+    "type": "decreasing",
+    "sequence": [
+      48,
+      42,
+      36,
+      30
+    ],
+    "answerOptions": [
+      22,
+      24,
+      27
+    ],
+    "correct": 24
+  },
+  {
+    "id": "m062",
+    "type": "pattern",
+    "sequence": [
+      8,
+      20,
+      32,
+      44
+    ],
+    "answerOptions": [
+      52,
+      56,
+      60
+    ],
+    "correct": 56
+  },
+  {
+    "id": "m063",
+    "type": "pattern",
+    "sequence": [
+      2,
+      4,
+      7,
+      11
+    ],
+    "answerOptions": [
+      14,
+      16,
+      17
+    ],
+    "correct": 16
+  },
+  {
+    "id": "m064",
+    "type": "decreasing",
+    "sequence": [
+      130,
+      115,
+      100,
+      85
+    ],
+    "answerOptions": [
+      66,
+      70,
+      75
+    ],
+    "correct": 70
+  },
+  {
+    "id": "m065",
+    "type": "pattern",
+    "sequence": [
+      18,
+      27,
+      36,
+      45
+    ],
+    "answerOptions": [
+      50,
+      54,
+      58
+    ],
+    "correct": 54
+  }
 ]

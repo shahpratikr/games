@@ -1,42 +1,1067 @@
 [
-  { "id": "e001", "type": "pattern", "sequence": ["red", "blue", "red", "blue"], "answerOptions": ["red", "green", "blue"], "correct": "red" },
-  { "id": "e002", "type": "pattern", "sequence": ["circle", "circle", "square", "circle", "circle"], "answerOptions": ["square", "circle", "triangle"], "correct": "square" },
-  { "id": "e003", "type": "pattern", "sequence": ["sun", "moon", "sun", "moon"], "answerOptions": ["sun", "star", "moon"], "correct": "sun" },
-  { "id": "e004", "type": "pattern", "sequence": ["big", "small", "big", "small"], "answerOptions": ["big", "medium", "small"], "correct": "big" },
-  { "id": "e005", "type": "pattern", "sequence": ["cat", "dog", "cat", "dog"], "answerOptions": ["cat", "bird", "dog"], "correct": "cat" },
-  { "id": "e006", "type": "pattern", "sequence": ["triangle", "triangle", "circle", "triangle", "triangle"], "answerOptions": ["circle", "triangle", "square"], "correct": "circle" },
-  { "id": "e007", "type": "pattern", "sequence": ["green", "yellow", "green", "yellow"], "answerOptions": ["green", "blue", "yellow"], "correct": "green" },
-  { "id": "e008", "type": "pattern", "sequence": ["star", "star", "heart", "star", "star"], "answerOptions": ["heart", "star", "moon"], "correct": "heart" },
-  { "id": "e009", "type": "pattern", "sequence": ["up", "down", "up", "down"], "answerOptions": ["up", "left", "down"], "correct": "up" },
-  { "id": "e010", "type": "pattern", "sequence": ["apple", "banana", "apple", "banana"], "answerOptions": ["apple", "grape", "banana"], "correct": "apple" },
-  { "id": "e011", "type": "pattern", "sequence": ["square", "square", "triangle", "square", "square"], "answerOptions": ["triangle", "square", "circle"], "correct": "triangle" },
-  { "id": "e012", "type": "pattern", "sequence": ["blue", "red", "blue", "red"], "answerOptions": ["blue", "green", "red"], "correct": "blue" },
-  { "id": "e013", "type": "pattern", "sequence": ["duck", "duck", "frog", "duck", "duck"], "answerOptions": ["frog", "duck", "fish"], "correct": "frog" },
-  { "id": "e014", "type": "pattern", "sequence": ["small", "big", "small", "big"], "answerOptions": ["small", "medium", "big"], "correct": "small" },
-  { "id": "e015", "type": "pattern", "sequence": ["moon", "sun", "moon", "sun"], "answerOptions": ["moon", "cloud", "sun"], "correct": "moon" },
-  { "id": "e016", "type": "pattern", "sequence": ["heart", "heart", "star", "heart", "heart"], "answerOptions": ["star", "heart", "circle"], "correct": "star" },
-  { "id": "e017", "type": "pattern", "sequence": ["red", "red", "blue", "red", "red"], "answerOptions": ["blue", "red", "green"], "correct": "blue" },
-  { "id": "e018", "type": "pattern", "sequence": ["fish", "bird", "fish", "bird"], "answerOptions": ["fish", "cat", "bird"], "correct": "fish" },
-  { "id": "e019", "type": "pattern", "sequence": ["circle", "square", "circle", "square"], "answerOptions": ["circle", "triangle", "square"], "correct": "circle" },
-  { "id": "e020", "type": "pattern", "sequence": ["yellow", "yellow", "green", "yellow", "yellow"], "answerOptions": ["green", "yellow", "blue"], "correct": "green" },
-  { "id": "e021", "type": "pattern", "sequence": ["car", "bus", "car", "bus"], "answerOptions": ["car", "train", "bus"], "correct": "car" },
-  { "id": "e022", "type": "pattern", "sequence": ["rain", "sun", "rain", "sun"], "answerOptions": ["rain", "snow", "sun"], "correct": "rain" },
-  { "id": "e023", "type": "pattern", "sequence": ["A", "B", "A", "B"], "answerOptions": ["A", "C", "B"], "correct": "A" },
-  { "id": "e024", "type": "pattern", "sequence": ["clap", "clap", "stomp", "clap", "clap"], "answerOptions": ["stomp", "clap", "jump"], "correct": "stomp" },
-  { "id": "e025", "type": "pattern", "sequence": ["1", "2", "1", "2"], "answerOptions": ["1", "3", "2"], "correct": "1" },
-  { "id": "e026", "type": "pattern", "sequence": ["hot", "cold", "hot", "cold"], "answerOptions": ["hot", "warm", "cold"], "correct": "hot" },
-  { "id": "e027", "type": "pattern", "sequence": ["owl", "owl", "bat", "owl", "owl"], "answerOptions": ["bat", "owl", "bee"], "correct": "bat" },
-  { "id": "e028", "type": "pattern", "sequence": ["left", "right", "left", "right"], "answerOptions": ["left", "up", "right"], "correct": "left" },
-  { "id": "e029", "type": "pattern", "sequence": ["purple", "orange", "purple", "orange"], "answerOptions": ["purple", "pink", "orange"], "correct": "purple" },
-  { "id": "e030", "type": "pattern", "sequence": ["drum", "drum", "bell", "drum", "drum"], "answerOptions": ["bell", "drum", "horn"], "correct": "bell" },
-  { "id": "e031", "type": "pattern", "sequence": ["spring", "winter", "spring", "winter"], "answerOptions": ["spring", "fall", "winter"], "correct": "spring" },
-  { "id": "e032", "type": "pattern", "sequence": ["short", "tall", "short", "tall"], "answerOptions": ["short", "wide", "tall"], "correct": "short" },
-  { "id": "e033", "type": "pattern", "sequence": ["lion", "lion", "tiger", "lion", "lion"], "answerOptions": ["tiger", "lion", "bear"], "correct": "tiger" },
-  { "id": "e034", "type": "pattern", "sequence": ["pink", "black", "pink", "black"], "answerOptions": ["pink", "white", "black"], "correct": "pink" },
-  { "id": "e035", "type": "pattern", "sequence": ["hop", "hop", "skip", "hop", "hop"], "answerOptions": ["skip", "hop", "run"], "correct": "skip" },
-  { "id": "e036", "type": "pattern", "sequence": ["diamond", "diamond", "oval", "diamond", "diamond"], "answerOptions": ["oval", "diamond", "square"], "correct": "oval" },
-  { "id": "e037", "type": "pattern", "sequence": ["fast", "slow", "fast", "slow"], "answerOptions": ["fast", "medium", "slow"], "correct": "fast" },
-  { "id": "e038", "type": "pattern", "sequence": ["sheep", "cow", "sheep", "cow"], "answerOptions": ["sheep", "goat", "cow"], "correct": "sheep" },
-  { "id": "e039", "type": "pattern", "sequence": ["night", "day", "night", "day"], "answerOptions": ["night", "noon", "day"], "correct": "night" },
-  { "id": "e040", "type": "pattern", "sequence": ["brown", "brown", "white", "brown", "brown"], "answerOptions": ["white", "brown", "black"], "correct": "white" }
+  {
+    "id": "e001",
+    "type": "pattern",
+    "sequence": [
+      "red",
+      "blue",
+      "red",
+      "blue"
+    ],
+    "answerOptions": [
+      "red",
+      "green",
+      "blue"
+    ],
+    "correct": "red"
+  },
+  {
+    "id": "e002",
+    "type": "pattern",
+    "sequence": [
+      "circle",
+      "circle",
+      "square",
+      "circle",
+      "circle"
+    ],
+    "answerOptions": [
+      "square",
+      "circle",
+      "triangle"
+    ],
+    "correct": "square"
+  },
+  {
+    "id": "e003",
+    "type": "pattern",
+    "sequence": [
+      "sun",
+      "moon",
+      "sun",
+      "moon"
+    ],
+    "answerOptions": [
+      "sun",
+      "star",
+      "moon"
+    ],
+    "correct": "sun"
+  },
+  {
+    "id": "e004",
+    "type": "pattern",
+    "sequence": [
+      "big",
+      "small",
+      "big",
+      "small"
+    ],
+    "answerOptions": [
+      "big",
+      "medium",
+      "small"
+    ],
+    "correct": "big"
+  },
+  {
+    "id": "e005",
+    "type": "pattern",
+    "sequence": [
+      "cat",
+      "dog",
+      "cat",
+      "dog"
+    ],
+    "answerOptions": [
+      "cat",
+      "bird",
+      "dog"
+    ],
+    "correct": "cat"
+  },
+  {
+    "id": "e006",
+    "type": "pattern",
+    "sequence": [
+      "triangle",
+      "triangle",
+      "circle",
+      "triangle",
+      "triangle"
+    ],
+    "answerOptions": [
+      "circle",
+      "triangle",
+      "square"
+    ],
+    "correct": "circle"
+  },
+  {
+    "id": "e007",
+    "type": "pattern",
+    "sequence": [
+      "green",
+      "yellow",
+      "green",
+      "yellow"
+    ],
+    "answerOptions": [
+      "green",
+      "blue",
+      "yellow"
+    ],
+    "correct": "green"
+  },
+  {
+    "id": "e008",
+    "type": "pattern",
+    "sequence": [
+      "star",
+      "star",
+      "heart",
+      "star",
+      "star"
+    ],
+    "answerOptions": [
+      "heart",
+      "star",
+      "moon"
+    ],
+    "correct": "heart"
+  },
+  {
+    "id": "e009",
+    "type": "pattern",
+    "sequence": [
+      "up",
+      "down",
+      "up",
+      "down"
+    ],
+    "answerOptions": [
+      "up",
+      "left",
+      "down"
+    ],
+    "correct": "up"
+  },
+  {
+    "id": "e010",
+    "type": "pattern",
+    "sequence": [
+      "apple",
+      "banana",
+      "apple",
+      "banana"
+    ],
+    "answerOptions": [
+      "apple",
+      "grape",
+      "banana"
+    ],
+    "correct": "apple"
+  },
+  {
+    "id": "e011",
+    "type": "pattern",
+    "sequence": [
+      "square",
+      "square",
+      "triangle",
+      "square",
+      "square"
+    ],
+    "answerOptions": [
+      "triangle",
+      "square",
+      "circle"
+    ],
+    "correct": "triangle"
+  },
+  {
+    "id": "e012",
+    "type": "pattern",
+    "sequence": [
+      "blue",
+      "red",
+      "blue",
+      "red"
+    ],
+    "answerOptions": [
+      "blue",
+      "green",
+      "red"
+    ],
+    "correct": "blue"
+  },
+  {
+    "id": "e013",
+    "type": "pattern",
+    "sequence": [
+      "duck",
+      "duck",
+      "frog",
+      "duck",
+      "duck"
+    ],
+    "answerOptions": [
+      "frog",
+      "duck",
+      "fish"
+    ],
+    "correct": "frog"
+  },
+  {
+    "id": "e014",
+    "type": "pattern",
+    "sequence": [
+      "small",
+      "big",
+      "small",
+      "big"
+    ],
+    "answerOptions": [
+      "small",
+      "medium",
+      "big"
+    ],
+    "correct": "small"
+  },
+  {
+    "id": "e015",
+    "type": "pattern",
+    "sequence": [
+      "moon",
+      "sun",
+      "moon",
+      "sun"
+    ],
+    "answerOptions": [
+      "moon",
+      "cloud",
+      "sun"
+    ],
+    "correct": "moon"
+  },
+  {
+    "id": "e016",
+    "type": "pattern",
+    "sequence": [
+      "heart",
+      "heart",
+      "star",
+      "heart",
+      "heart"
+    ],
+    "answerOptions": [
+      "star",
+      "heart",
+      "circle"
+    ],
+    "correct": "star"
+  },
+  {
+    "id": "e017",
+    "type": "pattern",
+    "sequence": [
+      "red",
+      "red",
+      "blue",
+      "red",
+      "red"
+    ],
+    "answerOptions": [
+      "blue",
+      "red",
+      "green"
+    ],
+    "correct": "blue"
+  },
+  {
+    "id": "e018",
+    "type": "pattern",
+    "sequence": [
+      "fish",
+      "bird",
+      "fish",
+      "bird"
+    ],
+    "answerOptions": [
+      "fish",
+      "cat",
+      "bird"
+    ],
+    "correct": "fish"
+  },
+  {
+    "id": "e019",
+    "type": "pattern",
+    "sequence": [
+      "circle",
+      "square",
+      "circle",
+      "square"
+    ],
+    "answerOptions": [
+      "circle",
+      "triangle",
+      "square"
+    ],
+    "correct": "circle"
+  },
+  {
+    "id": "e020",
+    "type": "pattern",
+    "sequence": [
+      "yellow",
+      "yellow",
+      "green",
+      "yellow",
+      "yellow"
+    ],
+    "answerOptions": [
+      "green",
+      "yellow",
+      "blue"
+    ],
+    "correct": "green"
+  },
+  {
+    "id": "e021",
+    "type": "pattern",
+    "sequence": [
+      "car",
+      "bus",
+      "car",
+      "bus"
+    ],
+    "answerOptions": [
+      "car",
+      "train",
+      "bus"
+    ],
+    "correct": "car"
+  },
+  {
+    "id": "e022",
+    "type": "pattern",
+    "sequence": [
+      "rain",
+      "sun",
+      "rain",
+      "sun"
+    ],
+    "answerOptions": [
+      "rain",
+      "snow",
+      "sun"
+    ],
+    "correct": "rain"
+  },
+  {
+    "id": "e023",
+    "type": "pattern",
+    "sequence": [
+      "A",
+      "B",
+      "A",
+      "B"
+    ],
+    "answerOptions": [
+      "A",
+      "C",
+      "B"
+    ],
+    "correct": "A"
+  },
+  {
+    "id": "e024",
+    "type": "pattern",
+    "sequence": [
+      "clap",
+      "clap",
+      "stomp",
+      "clap",
+      "clap"
+    ],
+    "answerOptions": [
+      "stomp",
+      "clap",
+      "jump"
+    ],
+    "correct": "stomp"
+  },
+  {
+    "id": "e025",
+    "type": "pattern",
+    "sequence": [
+      "1",
+      "2",
+      "1",
+      "2"
+    ],
+    "answerOptions": [
+      "1",
+      "3",
+      "2"
+    ],
+    "correct": "1"
+  },
+  {
+    "id": "e026",
+    "type": "pattern",
+    "sequence": [
+      "hot",
+      "cold",
+      "hot",
+      "cold"
+    ],
+    "answerOptions": [
+      "hot",
+      "warm",
+      "cold"
+    ],
+    "correct": "hot"
+  },
+  {
+    "id": "e027",
+    "type": "pattern",
+    "sequence": [
+      "owl",
+      "owl",
+      "bat",
+      "owl",
+      "owl"
+    ],
+    "answerOptions": [
+      "bat",
+      "owl",
+      "bee"
+    ],
+    "correct": "bat"
+  },
+  {
+    "id": "e028",
+    "type": "pattern",
+    "sequence": [
+      "left",
+      "right",
+      "left",
+      "right"
+    ],
+    "answerOptions": [
+      "left",
+      "up",
+      "right"
+    ],
+    "correct": "left"
+  },
+  {
+    "id": "e029",
+    "type": "pattern",
+    "sequence": [
+      "purple",
+      "orange",
+      "purple",
+      "orange"
+    ],
+    "answerOptions": [
+      "purple",
+      "pink",
+      "orange"
+    ],
+    "correct": "purple"
+  },
+  {
+    "id": "e030",
+    "type": "pattern",
+    "sequence": [
+      "drum",
+      "drum",
+      "bell",
+      "drum",
+      "drum"
+    ],
+    "answerOptions": [
+      "bell",
+      "drum",
+      "horn"
+    ],
+    "correct": "bell"
+  },
+  {
+    "id": "e031",
+    "type": "pattern",
+    "sequence": [
+      "spring",
+      "winter",
+      "spring",
+      "winter"
+    ],
+    "answerOptions": [
+      "spring",
+      "fall",
+      "winter"
+    ],
+    "correct": "spring"
+  },
+  {
+    "id": "e032",
+    "type": "pattern",
+    "sequence": [
+      "short",
+      "tall",
+      "short",
+      "tall"
+    ],
+    "answerOptions": [
+      "short",
+      "wide",
+      "tall"
+    ],
+    "correct": "short"
+  },
+  {
+    "id": "e033",
+    "type": "pattern",
+    "sequence": [
+      "lion",
+      "lion",
+      "tiger",
+      "lion",
+      "lion"
+    ],
+    "answerOptions": [
+      "tiger",
+      "lion",
+      "bear"
+    ],
+    "correct": "tiger"
+  },
+  {
+    "id": "e034",
+    "type": "pattern",
+    "sequence": [
+      "pink",
+      "black",
+      "pink",
+      "black"
+    ],
+    "answerOptions": [
+      "pink",
+      "white",
+      "black"
+    ],
+    "correct": "pink"
+  },
+  {
+    "id": "e035",
+    "type": "pattern",
+    "sequence": [
+      "hop",
+      "hop",
+      "skip",
+      "hop",
+      "hop"
+    ],
+    "answerOptions": [
+      "skip",
+      "hop",
+      "run"
+    ],
+    "correct": "skip"
+  },
+  {
+    "id": "e036",
+    "type": "pattern",
+    "sequence": [
+      "diamond",
+      "diamond",
+      "oval",
+      "diamond",
+      "diamond"
+    ],
+    "answerOptions": [
+      "oval",
+      "diamond",
+      "square"
+    ],
+    "correct": "oval"
+  },
+  {
+    "id": "e037",
+    "type": "pattern",
+    "sequence": [
+      "fast",
+      "slow",
+      "fast",
+      "slow"
+    ],
+    "answerOptions": [
+      "fast",
+      "medium",
+      "slow"
+    ],
+    "correct": "fast"
+  },
+  {
+    "id": "e038",
+    "type": "pattern",
+    "sequence": [
+      "sheep",
+      "cow",
+      "sheep",
+      "cow"
+    ],
+    "answerOptions": [
+      "sheep",
+      "goat",
+      "cow"
+    ],
+    "correct": "sheep"
+  },
+  {
+    "id": "e039",
+    "type": "pattern",
+    "sequence": [
+      "night",
+      "day",
+      "night",
+      "day"
+    ],
+    "answerOptions": [
+      "night",
+      "noon",
+      "day"
+    ],
+    "correct": "night"
+  },
+  {
+    "id": "e040",
+    "type": "pattern",
+    "sequence": [
+      "brown",
+      "brown",
+      "white",
+      "brown",
+      "brown"
+    ],
+    "answerOptions": [
+      "white",
+      "brown",
+      "black"
+    ],
+    "correct": "white"
+  },
+  {
+    "id": "e041",
+    "type": "pattern",
+    "sequence": [
+      "frog",
+      "toad",
+      "frog",
+      "toad"
+    ],
+    "answerOptions": [
+      "frog",
+      "newt",
+      "toad"
+    ],
+    "correct": "frog"
+  },
+  {
+    "id": "e042",
+    "type": "pattern",
+    "sequence": [
+      "square",
+      "circle",
+      "square",
+      "circle",
+      "square"
+    ],
+    "answerOptions": [
+      "circle",
+      "square",
+      "diamond"
+    ],
+    "correct": "circle"
+  },
+  {
+    "id": "e043",
+    "type": "pattern",
+    "sequence": [
+      "north",
+      "south",
+      "north",
+      "south"
+    ],
+    "answerOptions": [
+      "north",
+      "east",
+      "south"
+    ],
+    "correct": "north"
+  },
+  {
+    "id": "e044",
+    "type": "pattern",
+    "sequence": [
+      "loud",
+      "quiet",
+      "loud",
+      "quiet"
+    ],
+    "answerOptions": [
+      "loud",
+      "soft",
+      "quiet"
+    ],
+    "correct": "loud"
+  },
+  {
+    "id": "e045",
+    "type": "pattern",
+    "sequence": [
+      "mouse",
+      "cat",
+      "mouse",
+      "cat"
+    ],
+    "answerOptions": [
+      "mouse",
+      "rat",
+      "cat"
+    ],
+    "correct": "mouse"
+  },
+  {
+    "id": "e046",
+    "type": "pattern",
+    "sequence": [
+      "diamond",
+      "diamond",
+      "star",
+      "diamond",
+      "diamond"
+    ],
+    "answerOptions": [
+      "star",
+      "diamond",
+      "heart"
+    ],
+    "correct": "star"
+  },
+  {
+    "id": "e047",
+    "type": "pattern",
+    "sequence": [
+      "cloudy",
+      "sunny",
+      "cloudy",
+      "sunny"
+    ],
+    "answerOptions": [
+      "cloudy",
+      "windy",
+      "sunny"
+    ],
+    "correct": "cloudy"
+  },
+  {
+    "id": "e048",
+    "type": "pattern",
+    "sequence": [
+      "fox",
+      "fox",
+      "wolf",
+      "fox",
+      "fox"
+    ],
+    "answerOptions": [
+      "wolf",
+      "fox",
+      "bear"
+    ],
+    "correct": "wolf"
+  },
+  {
+    "id": "e049",
+    "type": "pattern",
+    "sequence": [
+      "north",
+      "east",
+      "north",
+      "east"
+    ],
+    "answerOptions": [
+      "north",
+      "west",
+      "east"
+    ],
+    "correct": "north"
+  },
+  {
+    "id": "e050",
+    "type": "pattern",
+    "sequence": [
+      "kiwi",
+      "mango",
+      "kiwi",
+      "mango"
+    ],
+    "answerOptions": [
+      "kiwi",
+      "peach",
+      "mango"
+    ],
+    "correct": "kiwi"
+  },
+  {
+    "id": "e051",
+    "type": "pattern",
+    "sequence": [
+      "oval",
+      "oval",
+      "hexagon",
+      "oval",
+      "oval"
+    ],
+    "answerOptions": [
+      "hexagon",
+      "oval",
+      "pentagon"
+    ],
+    "correct": "hexagon"
+  },
+  {
+    "id": "e052",
+    "type": "pattern",
+    "sequence": [
+      "grey",
+      "silver",
+      "grey",
+      "silver"
+    ],
+    "answerOptions": [
+      "grey",
+      "gold",
+      "silver"
+    ],
+    "correct": "grey"
+  },
+  {
+    "id": "e053",
+    "type": "pattern",
+    "sequence": [
+      "walk",
+      "walk",
+      "run",
+      "walk",
+      "walk"
+    ],
+    "answerOptions": [
+      "run",
+      "walk",
+      "jog"
+    ],
+    "correct": "run"
+  },
+  {
+    "id": "e054",
+    "type": "pattern",
+    "sequence": [
+      "begin",
+      "end",
+      "begin",
+      "end"
+    ],
+    "answerOptions": [
+      "begin",
+      "middle",
+      "end"
+    ],
+    "correct": "begin"
+  },
+  {
+    "id": "e055",
+    "type": "pattern",
+    "sequence": [
+      "camel",
+      "camel",
+      "goat",
+      "camel",
+      "camel"
+    ],
+    "answerOptions": [
+      "goat",
+      "camel",
+      "donkey"
+    ],
+    "correct": "goat"
+  },
+  {
+    "id": "e056",
+    "type": "pattern",
+    "sequence": [
+      "3",
+      "4",
+      "3",
+      "4"
+    ],
+    "answerOptions": [
+      "3",
+      "5",
+      "4"
+    ],
+    "correct": "3"
+  },
+  {
+    "id": "e057",
+    "type": "pattern",
+    "sequence": [
+      "teal",
+      "maroon",
+      "teal",
+      "maroon"
+    ],
+    "answerOptions": [
+      "teal",
+      "navy",
+      "maroon"
+    ],
+    "correct": "teal"
+  },
+  {
+    "id": "e058",
+    "type": "pattern",
+    "sequence": [
+      "whisper",
+      "whisper",
+      "shout",
+      "whisper",
+      "whisper"
+    ],
+    "answerOptions": [
+      "shout",
+      "whisper",
+      "mumble"
+    ],
+    "correct": "shout"
+  },
+  {
+    "id": "e059",
+    "type": "pattern",
+    "sequence": [
+      "morning",
+      "evening",
+      "morning",
+      "evening"
+    ],
+    "answerOptions": [
+      "morning",
+      "afternoon",
+      "evening"
+    ],
+    "correct": "morning"
+  },
+  {
+    "id": "e060",
+    "type": "pattern",
+    "sequence": [
+      "crab",
+      "crab",
+      "shrimp",
+      "crab",
+      "crab"
+    ],
+    "answerOptions": [
+      "shrimp",
+      "crab",
+      "clam"
+    ],
+    "correct": "shrimp"
+  },
+  {
+    "id": "e061",
+    "type": "pattern",
+    "sequence": [
+      "wide",
+      "narrow",
+      "wide",
+      "narrow"
+    ],
+    "answerOptions": [
+      "wide",
+      "thin",
+      "narrow"
+    ],
+    "correct": "wide"
+  },
+  {
+    "id": "e062",
+    "type": "pattern",
+    "sequence": [
+      "X",
+      "Y",
+      "X",
+      "Y"
+    ],
+    "answerOptions": [
+      "X",
+      "Z",
+      "Y"
+    ],
+    "correct": "X"
+  },
+  {
+    "id": "e063",
+    "type": "pattern",
+    "sequence": [
+      "thunder",
+      "thunder",
+      "lightning",
+      "thunder",
+      "thunder"
+    ],
+    "answerOptions": [
+      "lightning",
+      "thunder",
+      "storm"
+    ],
+    "correct": "lightning"
+  },
+  {
+    "id": "e064",
+    "type": "pattern",
+    "sequence": [
+      "indoor",
+      "outdoor",
+      "indoor",
+      "outdoor"
+    ],
+    "answerOptions": [
+      "indoor",
+      "upstairs",
+      "outdoor"
+    ],
+    "correct": "indoor"
+  },
+  {
+    "id": "e065",
+    "type": "pattern",
+    "sequence": [
+      "puppy",
+      "puppy",
+      "kitten",
+      "puppy",
+      "puppy"
+    ],
+    "answerOptions": [
+      "kitten",
+      "puppy",
+      "cub"
+    ],
+    "correct": "kitten"
+  }
 ]

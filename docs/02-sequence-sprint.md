@@ -14,7 +14,7 @@ Fast, replayable pattern-recognition game. Player is shown a sequence with one i
   { "id": "e002", "type": "pattern", "sequence": ["circle","circle","square","circle","circle"], "answerOptions": ["square","circle","triangle"], "correct": "square" }
 ]
 ```
-Minimum 20 items. Patterns of length 3-5, simple AB/AAB repeating structures.
+Minimum 40 items. Patterns of length 3-5, simple AB/AAB repeating structures.
 
 **`content/mid.json` (age 7)** — numeric and logic sequences:
 ```json
@@ -23,7 +23,7 @@ Minimum 20 items. Patterns of length 3-5, simple AB/AAB repeating structures.
   { "id": "m002", "type": "odd_even", "sequence": [1,3,5], "answerOptions": [6,7,8], "correct": 7 }
 ]
 ```
-Minimum 20 items. Includes simple arithmetic sequences (skip counting by 2/5/10), odd/even patterns, basic increasing/decreasing sequences.
+Minimum 40 items. Includes simple arithmetic sequences (skip counting by 2/5/10), odd/even patterns, basic increasing/decreasing sequences.
 
 Schema fields: `id`, `type`, `sequence` (array), `answerOptions`, `correct`. Tier-agnostic rendering — same component shows a sequence of items (text, number, or icon) and 3 answer choices regardless of tier.
 

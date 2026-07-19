@@ -14,7 +14,7 @@ A tile-based grid adventure. The player character moves across a map toward a go
   { "id": "e002", "type": "shape", "prompt": "Which shape is a triangle?", "answerOptions": ["circle.png","triangle.png","square.png"], "correct": "triangle.png" }
 ]
 ```
-Minimum 20 items. Types: counting objects (1-10), shape identification, simple "which group has more" comparisons.
+Minimum 40 items. Types: counting objects (1-10), shape identification, simple "which group has more" comparisons.
 
 **`content/mid.json` (age 7 / "mid" tier)** — addition, subtraction, simple word problems:
 ```json
@@ -23,7 +23,7 @@ Minimum 20 items. Types: counting objects (1-10), shape identification, simple "
   { "id": "m002", "type": "word_problem", "prompt": "Sam has 4 apples and finds 2 more. How many now?", "answerOptions": [5,6,7], "correct": 6 }
 ]
 ```
-Minimum 20 items. Types: addition/subtraction within 20, simple word problems, basic comparisons (>, <, =).
+Minimum 40 items. Types: addition/subtraction within 20, simple word problems, basic comparisons (>, <, =).
 
 Content schema is consistent across tiers (`id`, `type`, `prompt`, `answerOptions`, `correct`, optional `asset`) so the rendering/answer-checking code is tier-agnostic — only the JSON differs.
 

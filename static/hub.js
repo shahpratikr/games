@@ -168,6 +168,23 @@
     }
   }
 
+  async function handleResetStats(gameId, gameName) {
+    if (!activeProfile) return;
+    const confirmed = confirm(`Reset statistics for "${escapeHtml(gameName)}"? This cannot be undone.`);
+    if (!confirmed) return;
+
+    try {
+      await apiFetch('/api/progress/reset', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ profile_id: activeProfile.id, game_id: gameId })
+      });
+      await showHub(activeProfile.id);
+    } catch (e) {
+      alert('Could not reset statistics: ' + e.message);
+    }
+  }
+
   function getAvatarEmoji(name) {
     // Simple deterministic avatar based on first letter
     const map = {
@@ -206,7 +223,8 @@
 
     const games = [
       { id: 'number-quest', name: 'Number Quest', icon: '🌴' },
-      { id: 'sequence-sprint', name: 'Sequence Sprint', icon: '⚡' }
+      { id: 'sequence-sprint', name: 'Sequence Sprint', icon: '⚡' },
+      { id: 'word-forest', name: 'Word Forest', icon: '🌳' }
     ];
 
     games.forEach(game => {
@@ -215,6 +233,9 @@
       const attempts = prog ? prog.attempts : 0;
       const correct = prog ? prog.correct : 0;
       const accuracy = attempts > 0 ? Math.round((correct / attempts) * 100) : null;
+
+      const tileWrapper = document.createElement('div');
+      tileWrapper.className = 'game-tile-wrapper';
 
       const tile = document.createElement('button');
       tile.className = 'game-tile';
@@ -229,7 +250,20 @@
         </div>
       `;
       tile.addEventListener('click', () => launchGame(game.id));
-      gameTilesEl.appendChild(tile);
+
+      const resetBtn = document.createElement('button');
+      resetBtn.className = 'game-reset-btn';
+      resetBtn.setAttribute('tabindex', '0');
+      resetBtn.innerHTML = '🔄';
+      resetBtn.title = 'Reset statistics';
+      resetBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        handleResetStats(game.id, game.name);
+      });
+
+      tileWrapper.appendChild(tile);
+      tileWrapper.appendChild(resetBtn);
+      gameTilesEl.appendChild(tileWrapper);
     });
   }
 
@@ -256,6 +290,15 @@
         window.showHub(activeProfile.id);
       });
       SequenceSprintGame.init(activeProfile.id, activeProfile.difficulty_tier, gameContainerView);
+    } else if (gameId === 'word-forest') {
+      if (typeof WordForestGame === 'undefined') {
+        gameContainerView.innerHTML = '<p style="color:white;padding:40px;text-align:center;">Game script not loaded.</p>';
+        return;
+      }
+      WordForestGame.onExit(() => {
+        window.showHub(activeProfile.id);
+      });
+      WordForestGame.init(activeProfile.id, activeProfile.difficulty_tier, gameContainerView);
     }
   }
 

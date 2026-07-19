@@ -1,0 +1,751 @@
+[
+  {
+    "id": "e001",
+    "type": "letter_match",
+    "prompt": "Which letter does this start with?",
+    "visual": "🍎",
+    "answerOptions": [
+      "A",
+      "B",
+      "C"
+    ],
+    "correct": "A"
+  },
+  {
+    "id": "e002",
+    "type": "letter_id",
+    "prompt": "Find the letter B",
+    "answerOptions": [
+      "D",
+      "B",
+      "P"
+    ],
+    "correct": "B"
+  },
+  {
+    "id": "e003",
+    "type": "letter_match",
+    "prompt": "Which letter does this start with?",
+    "visual": "🐸",
+    "answerOptions": [
+      "F",
+      "G",
+      "N"
+    ],
+    "correct": "F"
+  },
+  {
+    "id": "e004",
+    "type": "letter_match",
+    "prompt": "Which letter does this start with?",
+    "visual": "🌟",
+    "answerOptions": [
+      "S",
+      "Z",
+      "C"
+    ],
+    "correct": "S"
+  },
+  {
+    "id": "e005",
+    "type": "letter_id",
+    "prompt": "Find the letter M",
+    "answerOptions": [
+      "N",
+      "M",
+      "W"
+    ],
+    "correct": "M"
+  },
+  {
+    "id": "e006",
+    "type": "letter_match",
+    "prompt": "Which letter does this start with?",
+    "visual": "🍌",
+    "answerOptions": [
+      "B",
+      "R",
+      "T"
+    ],
+    "correct": "B"
+  },
+  {
+    "id": "e007",
+    "type": "case_match",
+    "prompt": "Which one is lowercase 'a'?",
+    "answerOptions": [
+      "A",
+      "a",
+      "e"
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "e008",
+    "type": "letter_id",
+    "prompt": "Find the letter T",
+    "answerOptions": [
+      "F",
+      "T",
+      "L"
+    ],
+    "correct": "T"
+  },
+  {
+    "id": "e009",
+    "type": "letter_match",
+    "prompt": "Which letter does this start with?",
+    "visual": "🦋",
+    "answerOptions": [
+      "B",
+      "V",
+      "W"
+    ],
+    "correct": "B"
+  },
+  {
+    "id": "e010",
+    "type": "case_match",
+    "prompt": "Which one is uppercase 'D'?",
+    "answerOptions": [
+      "d",
+      "b",
+      "D"
+    ],
+    "correct": "D"
+  },
+  {
+    "id": "e011",
+    "type": "letter_match",
+    "prompt": "Which letter does this start with?",
+    "visual": "🐠",
+    "answerOptions": [
+      "F",
+      "H",
+      "P"
+    ],
+    "correct": "F"
+  },
+  {
+    "id": "e012",
+    "type": "letter_id",
+    "prompt": "Find the letter R",
+    "answerOptions": [
+      "R",
+      "P",
+      "B"
+    ],
+    "correct": "R"
+  },
+  {
+    "id": "e013",
+    "type": "letter_match",
+    "prompt": "Which letter does this start with?",
+    "visual": "🍒",
+    "answerOptions": [
+      "C",
+      "S",
+      "K"
+    ],
+    "correct": "C"
+  },
+  {
+    "id": "e014",
+    "type": "case_match",
+    "prompt": "Which one is lowercase 'g'?",
+    "answerOptions": [
+      "g",
+      "q",
+      "G"
+    ],
+    "correct": "g"
+  },
+  {
+    "id": "e015",
+    "type": "letter_match",
+    "prompt": "Which letter does this start with?",
+    "visual": "🍓",
+    "answerOptions": [
+      "S",
+      "F",
+      "Z"
+    ],
+    "correct": "S"
+  },
+  {
+    "id": "e016",
+    "type": "letter_id",
+    "prompt": "Find the letter K",
+    "answerOptions": [
+      "X",
+      "K",
+      "H"
+    ],
+    "correct": "K"
+  },
+  {
+    "id": "e017",
+    "type": "letter_match",
+    "prompt": "Which letter does this start with?",
+    "visual": "🦜",
+    "answerOptions": [
+      "P",
+      "R",
+      "Q"
+    ],
+    "correct": "P"
+  },
+  {
+    "id": "e018",
+    "type": "case_match",
+    "prompt": "Which one is uppercase 'N'?",
+    "answerOptions": [
+      "n",
+      "N",
+      "M"
+    ],
+    "correct": "N"
+  },
+  {
+    "id": "e019",
+    "type": "letter_match",
+    "prompt": "Which letter does this start with?",
+    "visual": "🐞",
+    "answerOptions": [
+      "L",
+      "I",
+      "D"
+    ],
+    "correct": "L"
+  },
+  {
+    "id": "e020",
+    "type": "letter_id",
+    "prompt": "Find the letter E",
+    "answerOptions": [
+      "F",
+      "E",
+      "C"
+    ],
+    "correct": "E"
+  },
+  {
+    "id": "e021",
+    "type": "letter_match",
+    "prompt": "Which letter does this start with?",
+    "visual": "🍇",
+    "answerOptions": [
+      "G",
+      "J",
+      "Y"
+    ],
+    "correct": "G"
+  },
+  {
+    "id": "e022",
+    "type": "case_match",
+    "prompt": "Which one is lowercase 't'?",
+    "answerOptions": [
+      "f",
+      "t",
+      "l"
+    ],
+    "correct": "t"
+  },
+  {
+    "id": "e023",
+    "type": "letter_match",
+    "prompt": "Which letter does this start with?",
+    "visual": "🐢",
+    "answerOptions": [
+      "T",
+      "V",
+      "U"
+    ],
+    "correct": "T"
+  },
+  {
+    "id": "e024",
+    "type": "letter_id",
+    "prompt": "Find the letter W",
+    "answerOptions": [
+      "V",
+      "W",
+      "M"
+    ],
+    "correct": "W"
+  },
+  {
+    "id": "e025",
+    "type": "letter_match",
+    "prompt": "Which letter does this start with?",
+    "visual": "🐦",
+    "answerOptions": [
+      "B",
+      "D",
+      "R"
+    ],
+    "correct": "B"
+  },
+  {
+    "id": "e026",
+    "type": "letter_match",
+    "prompt": "Which letter does this start with?",
+    "visual": "🐘",
+    "answerOptions": [
+      "E",
+      "L",
+      "O"
+    ],
+    "correct": "E"
+  },
+  {
+    "id": "e027",
+    "type": "letter_match",
+    "prompt": "Which letter does this start with?",
+    "visual": "🦁",
+    "answerOptions": [
+      "L",
+      "N",
+      "K"
+    ],
+    "correct": "L"
+  },
+  {
+    "id": "e028",
+    "type": "letter_id",
+    "prompt": "Find the letter H",
+    "answerOptions": [
+      "H",
+      "N",
+      "U"
+    ],
+    "correct": "H"
+  },
+  {
+    "id": "e029",
+    "type": "letter_match",
+    "prompt": "Which letter does this start with?",
+    "visual": "🐍",
+    "answerOptions": [
+      "S",
+      "X",
+      "C"
+    ],
+    "correct": "S"
+  },
+  {
+    "id": "e030",
+    "type": "case_match",
+    "prompt": "Which one is lowercase 'b'?",
+    "answerOptions": [
+      "b",
+      "d",
+      "p"
+    ],
+    "correct": "b"
+  },
+  {
+    "id": "e031",
+    "type": "letter_match",
+    "prompt": "Which letter does this start with?",
+    "visual": "🦊",
+    "answerOptions": [
+      "F",
+      "V",
+      "J"
+    ],
+    "correct": "F"
+  },
+  {
+    "id": "e032",
+    "type": "letter_id",
+    "prompt": "Find the letter J",
+    "answerOptions": [
+      "J",
+      "I",
+      "Y"
+    ],
+    "correct": "J"
+  },
+  {
+    "id": "e033",
+    "type": "letter_match",
+    "prompt": "Which letter does this start with?",
+    "visual": "🐨",
+    "answerOptions": [
+      "K",
+      "X",
+      "C"
+    ],
+    "correct": "K"
+  },
+  {
+    "id": "e034",
+    "type": "case_match",
+    "prompt": "Which one is uppercase 'P'?",
+    "answerOptions": [
+      "p",
+      "P",
+      "R"
+    ],
+    "correct": "P"
+  },
+  {
+    "id": "e035",
+    "type": "letter_match",
+    "prompt": "Which letter does this start with?",
+    "visual": "🦓",
+    "answerOptions": [
+      "Z",
+      "X",
+      "Q"
+    ],
+    "correct": "Z"
+  },
+  {
+    "id": "e036",
+    "type": "letter_id",
+    "prompt": "Find the letter Q",
+    "answerOptions": [
+      "Q",
+      "O",
+      "G"
+    ],
+    "correct": "Q"
+  },
+  {
+    "id": "e037",
+    "type": "letter_match",
+    "prompt": "Which letter does this start with?",
+    "visual": "🐋",
+    "answerOptions": [
+      "W",
+      "M",
+      "U"
+    ],
+    "correct": "W"
+  },
+  {
+    "id": "e038",
+    "type": "case_match",
+    "prompt": "Which one is lowercase 'r'?",
+    "answerOptions": [
+      "r",
+      "n",
+      "m"
+    ],
+    "correct": "r"
+  },
+  {
+    "id": "e039",
+    "type": "letter_match",
+    "prompt": "Which letter does this start with?",
+    "visual": "🦉",
+    "answerOptions": [
+      "O",
+      "Q",
+      "D"
+    ],
+    "correct": "O"
+  },
+  {
+    "id": "e040",
+    "type": "letter_id",
+    "prompt": "Find the letter U",
+    "answerOptions": [
+      "U",
+      "V",
+      "Y"
+    ],
+    "correct": "U"
+  },
+  {
+    "id": "e041",
+    "type": "letter_match",
+    "prompt": "Which letter does this start with?",
+    "visual": "🐄",
+    "answerOptions": [
+      "C",
+      "G",
+      "Z"
+    ],
+    "correct": "C"
+  },
+  {
+    "id": "e042",
+    "type": "case_match",
+    "prompt": "Which one is uppercase 'Y'?",
+    "answerOptions": [
+      "y",
+      "Y",
+      "V"
+    ],
+    "correct": "Y"
+  },
+  {
+    "id": "e043",
+    "type": "letter_match",
+    "prompt": "Which letter does this start with?",
+    "visual": "🐖",
+    "answerOptions": [
+      "P",
+      "B",
+      "J"
+    ],
+    "correct": "P"
+  },
+  {
+    "id": "e044",
+    "type": "letter_id",
+    "prompt": "Find the letter X",
+    "answerOptions": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "correct": "X"
+  },
+  {
+    "id": "e045",
+    "type": "letter_match",
+    "prompt": "Which letter does this start with?",
+    "visual": "🦌",
+    "answerOptions": [
+      "D",
+      "B",
+      "T"
+    ],
+    "correct": "D"
+  },
+  {
+    "id": "e046",
+    "type": "case_match",
+    "prompt": "Which one is lowercase 'j'?",
+    "answerOptions": [
+      "j",
+      "i",
+      "l"
+    ],
+    "correct": "j"
+  },
+  {
+    "id": "e047",
+    "type": "letter_match",
+    "prompt": "Which letter does this start with?",
+    "visual": "🐑",
+    "answerOptions": [
+      "S",
+      "T",
+      "Y"
+    ],
+    "correct": "S"
+  },
+  {
+    "id": "e048",
+    "type": "letter_id",
+    "prompt": "Find the letter V",
+    "answerOptions": [
+      "V",
+      "U",
+      "W"
+    ],
+    "correct": "V"
+  },
+  {
+    "id": "e049",
+    "type": "letter_match",
+    "prompt": "Which letter does this start with?",
+    "visual": "🦄",
+    "answerOptions": [
+      "U",
+      "N",
+      "W"
+    ],
+    "correct": "U"
+  },
+  {
+    "id": "e050",
+    "type": "case_match",
+    "prompt": "Which one is uppercase 'Q'?",
+    "answerOptions": [
+      "q",
+      "Q",
+      "O"
+    ],
+    "correct": "Q"
+  },
+  {
+    "id": "e051",
+    "type": "letter_match",
+    "prompt": "Which letter does this start with?",
+    "visual": "🐁",
+    "answerOptions": [
+      "M",
+      "H",
+      "N"
+    ],
+    "correct": "M"
+  },
+  {
+    "id": "e052",
+    "type": "letter_id",
+    "prompt": "Find the letter Y",
+    "answerOptions": [
+      "Y",
+      "V",
+      "Z"
+    ],
+    "correct": "Y"
+  },
+  {
+    "id": "e053",
+    "type": "letter_match",
+    "prompt": "Which letter does this start with?",
+    "visual": "🐹",
+    "answerOptions": [
+      "H",
+      "M",
+      "R"
+    ],
+    "correct": "H"
+  },
+  {
+    "id": "e054",
+    "type": "case_match",
+    "prompt": "Which one is lowercase 'q'?",
+    "answerOptions": [
+      "q",
+      "g",
+      "p"
+    ],
+    "correct": "q"
+  },
+  {
+    "id": "e055",
+    "type": "letter_match",
+    "prompt": "Which letter does this start with?",
+    "visual": "🦅",
+    "answerOptions": [
+      "E",
+      "F",
+      "J"
+    ],
+    "correct": "E"
+  },
+  {
+    "id": "e056",
+    "type": "letter_id",
+    "prompt": "Find the letter Z",
+    "answerOptions": [
+      "Z",
+      "S",
+      "X"
+    ],
+    "correct": "Z"
+  },
+  {
+    "id": "e057",
+    "type": "letter_match",
+    "prompt": "Which letter does this start with?",
+    "visual": "🐆",
+    "answerOptions": [
+      "L",
+      "N",
+      "R"
+    ],
+    "correct": "L"
+  },
+  {
+    "id": "e058",
+    "type": "case_match",
+    "prompt": "Which one is uppercase 'U'?",
+    "answerOptions": [
+      "u",
+      "U",
+      "V"
+    ],
+    "correct": "U"
+  },
+  {
+    "id": "e059",
+    "type": "letter_match",
+    "prompt": "Which letter does this start with?",
+    "visual": "🦒",
+    "answerOptions": [
+      "G",
+      "J",
+      "C"
+    ],
+    "correct": "G"
+  },
+  {
+    "id": "e060",
+    "type": "letter_id",
+    "prompt": "Find the letter O",
+    "answerOptions": [
+      "O",
+      "C",
+      "G"
+    ],
+    "correct": "O"
+  },
+  {
+    "id": "e061",
+    "type": "letter_match",
+    "prompt": "Which letter does this start with?",
+    "visual": "🐇",
+    "answerOptions": [
+      "R",
+      "P",
+      "V"
+    ],
+    "correct": "R"
+  },
+  {
+    "id": "e062",
+    "type": "case_match",
+    "prompt": "Which one is lowercase 'v'?",
+    "answerOptions": [
+      "v",
+      "u",
+      "w"
+    ],
+    "correct": "v"
+  },
+  {
+    "id": "e063",
+    "type": "letter_match",
+    "prompt": "Which letter does this start with?",
+    "visual": "🐗",
+    "answerOptions": [
+      "B",
+      "D",
+      "K"
+    ],
+    "correct": "B"
+  },
+  {
+    "id": "e064",
+    "type": "letter_id",
+    "prompt": "Find the letter I",
+    "answerOptions": [
+      "I",
+      "J",
+      "L"
+    ],
+    "correct": "I"
+  },
+  {
+    "id": "e065",
+    "type": "letter_match",
+    "prompt": "Which letter does this start with?",
+    "visual": "🦇",
+    "answerOptions": [
+      "B",
+      "H",
+      "P"
+    ],
+    "correct": "B"
+  }
+]

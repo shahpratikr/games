@@ -1,42 +1,782 @@
 [
-  { "id": "e001", "type": "count", "prompt": "How many 🍎 apples?", "visual": "🍎🍎🍎", "answerOptions": [2, 3, 4], "correct": 3 },
-  { "id": "e002", "type": "count", "prompt": "How many 🌟 stars?", "visual": "🌟🌟", "answerOptions": [1, 2, 3], "correct": 2 },
-  { "id": "e003", "type": "count", "prompt": "How many 🐸 frogs?", "visual": "🐸🐸🐸🐸", "answerOptions": [3, 4, 5], "correct": 4 },
-  { "id": "e004", "type": "count", "prompt": "How many 🍌 bananas?", "visual": "🍌🍌🍌🍌🍌", "answerOptions": [4, 5, 6], "correct": 5 },
-  { "id": "e005", "type": "count", "prompt": "How many 🦋 butterflies?", "visual": "🦋🦋🦋🦋🦋🦋", "answerOptions": [5, 6, 7], "correct": 6 },
-  { "id": "e006", "type": "count", "prompt": "How many 🐠 fish?", "visual": "🐠🐠🐠🐠🐠🐠🐠", "answerOptions": [6, 7, 8], "correct": 7 },
-  { "id": "e007", "type": "count", "prompt": "How many 🍒 cherries?", "visual": "🍒🍒🍒🍒🍒🍒", "answerOptions": [5, 6, 7], "correct": 6 },
-  { "id": "e008", "type": "count", "prompt": "How many 🍓 strawberries?", "visual": "🍓", "answerOptions": [1, 2, 3], "correct": 1 },
-  { "id": "e009", "type": "shape", "prompt": "Which shape is a circle?", "visual": "🔴 🔺 🟦", "answerOptions": ["circle", "triangle", "square"], "correct": "circle" },
-  { "id": "e010", "type": "shape", "prompt": "Which shape is a triangle?", "visual": "🔴 🔺 🟦", "answerOptions": ["circle", "triangle", "square"], "correct": "triangle" },
-  { "id": "e011", "type": "shape", "prompt": "A pizza slice is shaped like a...?", "visual": "🍕", "answerOptions": ["circle", "triangle", "square"], "correct": "triangle" },
-  { "id": "e012", "type": "shape", "prompt": "A sun is shaped like a...?", "visual": "☀️", "answerOptions": ["circle", "triangle", "square"], "correct": "circle" },
-  { "id": "e013", "type": "color", "prompt": "Which one is RED?", "visual": "🔴 🟡 🔵", "answerOptions": ["red", "yellow", "blue"], "correct": "red" },
-  { "id": "e014", "type": "color", "prompt": "Which one is YELLOW?", "visual": "🔴 🟡 🔵", "answerOptions": ["red", "yellow", "blue"], "correct": "yellow" },
-  { "id": "e015", "type": "color", "prompt": "Which one is BLUE?", "visual": "🔴 🟡 🔵", "answerOptions": ["red", "yellow", "blue"], "correct": "blue" },
-  { "id": "e016", "type": "color", "prompt": "What color is 🍎?", "visual": "🍎", "answerOptions": ["red", "yellow", "green"], "correct": "red" },
-  { "id": "e017", "type": "color", "prompt": "What color is 🌟?", "visual": "🌟", "answerOptions": ["red", "yellow", "blue"], "correct": "yellow" },
-  { "id": "e018", "type": "color", "prompt": "What color is 🌿?", "visual": "🌿", "answerOptions": ["red", "yellow", "green"], "correct": "green" },
-  { "id": "e019", "type": "more", "prompt": "Which group has MORE?", "visual": "Group A: 🍎🍎🍎  vs  Group B: 🍎🍎🍎🍎🍎", "answerOptions": ["Group A", "Group B", "Same"], "correct": "Group B" },
-  { "id": "e020", "type": "more", "prompt": "Which group has MORE?", "visual": "Group A: 🌟🌟🌟🌟🌟🌟  vs  Group B: 🌟🌟🌟", "answerOptions": ["Group A", "Group B", "Same"], "correct": "Group A" },
-  { "id": "e021", "type": "more", "prompt": "Which group has MORE?", "visual": "Group A: 🐸🐸  vs  Group B: 🐸🐸🐸🐸🐸🐸🐸", "answerOptions": ["Group A", "Group B", "Same"], "correct": "Group B" },
-  { "id": "e022", "type": "more", "prompt": "Which group has MORE?", "visual": "Group A: 🍌🍌🍌🍌  vs  Group B: 🍌🍌🍌🍌", "answerOptions": ["Group A", "Group B", "Same"], "correct": "Same" },
-  { "id": "e023", "type": "less", "prompt": "Which group has LESS?", "visual": "Group A: 🦋🦋🦋🦋🦋  vs  Group B: 🦋🦋", "answerOptions": ["Group A", "Group B", "Same"], "correct": "Group B" },
-  { "id": "e024", "type": "less", "prompt": "Which group has LESS?", "visual": "Group A: 🐝🐝🐝🐝  vs  Group B: 🐝🐝🐝🐝🐝🐝", "answerOptions": ["Group A", "Group B", "Same"], "correct": "Group A" },
-  { "id": "e025", "type": "less", "prompt": "Which group has LESS?", "visual": "Group A: 🍓🍓🍓  vs  Group B: 🍓🍓🍓", "answerOptions": ["Group A", "Group B", "Same"], "correct": "Same" },
-  { "id": "e026", "type": "shape", "prompt": "A window is shaped like a...?", "visual": "🪟", "answerOptions": ["circle", "triangle", "square"], "correct": "square" },
-  { "id": "e027", "type": "shape", "prompt": "A clock face is shaped like a...?", "visual": "🕐", "answerOptions": ["circle", "triangle", "square"], "correct": "circle" },
-  { "id": "e028", "type": "color", "prompt": "What color is 🍋?", "visual": "🍋", "answerOptions": ["red", "yellow", "green"], "correct": "yellow" },
-  { "id": "e029", "type": "count", "prompt": "How many 🦜 parrots?", "visual": "🦜🦜🦜", "answerOptions": [2, 3, 4], "correct": 3 },
-  { "id": "e030", "type": "count", "prompt": "How many 🐞 ladybugs?", "visual": "🐞🐞🐞🐞🐞", "answerOptions": [4, 5, 6], "correct": 5 },
-  { "id": "e031", "type": "count", "prompt": "How many 🍇 grapes?", "visual": "🍇🍇🍇🍇🍇🍇🍇", "answerOptions": [6, 7, 8], "correct": 7 },
-  { "id": "e032", "type": "count", "prompt": "How many 🐦 birds?", "visual": "🐦🐦🐦🐦🐦🐦🐦🐦🐦", "answerOptions": [8, 9, 10], "correct": 9 },
-  { "id": "e033", "type": "count", "prompt": "How many 🐢 turtles?", "visual": "🐢🐢🐢🐢🐢🐢🐢🐢🐢🐢", "answerOptions": [9, 10, 11], "correct": 10 },
-  { "id": "e034", "type": "shape", "prompt": "A book is shaped like a...?", "visual": "📖", "answerOptions": ["circle", "triangle", "square"], "correct": "square" },
-  { "id": "e035", "type": "shape", "prompt": "A slice of watermelon is shaped like a...?", "visual": "🍉", "answerOptions": ["circle", "triangle", "square"], "correct": "triangle" },
-  { "id": "e036", "type": "color", "prompt": "What color is 🍇?", "visual": "🍇", "answerOptions": ["purple", "yellow", "green"], "correct": "purple" },
-  { "id": "e037", "type": "color", "prompt": "What color is 🍊?", "visual": "🍊", "answerOptions": ["orange", "red", "yellow"], "correct": "orange" },
-  { "id": "e038", "type": "more", "prompt": "Which group has MORE?", "visual": "Group A: 🐦🐦🐦🐦🐦🐦🐦🐦  vs  Group B: 🐦🐦🐦🐦", "answerOptions": ["Group A", "Group B", "Same"], "correct": "Group A" },
-  { "id": "e039", "type": "less", "prompt": "Which group has LESS?", "visual": "Group A: 🍇🍇🍇🍇🍇  vs  Group B: 🍇🍇🍇", "answerOptions": ["Group A", "Group B", "Same"], "correct": "Group B" },
-  { "id": "e040", "type": "count", "prompt": "How many 🦖 dinosaurs?", "visual": "🦖🦖🦖🦖🦖🦖", "answerOptions": [5, 6, 7], "correct": 6 }
+  {
+    "id": "e001",
+    "type": "count",
+    "prompt": "How many 🍎 apples?",
+    "visual": "🍎🍎🍎",
+    "answerOptions": [
+      2,
+      3,
+      4
+    ],
+    "correct": 3
+  },
+  {
+    "id": "e002",
+    "type": "count",
+    "prompt": "How many 🌟 stars?",
+    "visual": "🌟🌟",
+    "answerOptions": [
+      1,
+      2,
+      3
+    ],
+    "correct": 2
+  },
+  {
+    "id": "e003",
+    "type": "count",
+    "prompt": "How many 🐸 frogs?",
+    "visual": "🐸🐸🐸🐸",
+    "answerOptions": [
+      3,
+      4,
+      5
+    ],
+    "correct": 4
+  },
+  {
+    "id": "e004",
+    "type": "count",
+    "prompt": "How many 🍌 bananas?",
+    "visual": "🍌🍌🍌🍌🍌",
+    "answerOptions": [
+      4,
+      5,
+      6
+    ],
+    "correct": 5
+  },
+  {
+    "id": "e005",
+    "type": "count",
+    "prompt": "How many 🦋 butterflies?",
+    "visual": "🦋🦋🦋🦋🦋🦋",
+    "answerOptions": [
+      5,
+      6,
+      7
+    ],
+    "correct": 6
+  },
+  {
+    "id": "e006",
+    "type": "count",
+    "prompt": "How many 🐠 fish?",
+    "visual": "🐠🐠🐠🐠🐠🐠🐠",
+    "answerOptions": [
+      6,
+      7,
+      8
+    ],
+    "correct": 7
+  },
+  {
+    "id": "e007",
+    "type": "count",
+    "prompt": "How many 🍒 cherries?",
+    "visual": "🍒🍒🍒🍒🍒🍒",
+    "answerOptions": [
+      4,
+      6,
+      7
+    ],
+    "correct": 6
+  },
+  {
+    "id": "e008",
+    "type": "count",
+    "prompt": "How many 🍓 strawberries?",
+    "visual": "🍓",
+    "answerOptions": [
+      1,
+      0,
+      3
+    ],
+    "correct": 1
+  },
+  {
+    "id": "e009",
+    "type": "shape",
+    "prompt": "Which shape is a circle?",
+    "visual": "🔴 🔺 🟦",
+    "answerOptions": [
+      "circle",
+      "triangle",
+      "square"
+    ],
+    "correct": "circle"
+  },
+  {
+    "id": "e010",
+    "type": "shape",
+    "prompt": "Which shape is a triangle?",
+    "visual": "🔴 🔺 🟦",
+    "answerOptions": [
+      "circle",
+      "triangle",
+      "square"
+    ],
+    "correct": "triangle"
+  },
+  {
+    "id": "e011",
+    "type": "shape",
+    "prompt": "A pizza slice is shaped like a...?",
+    "visual": "🍕",
+    "answerOptions": [
+      "circle",
+      "triangle",
+      "square"
+    ],
+    "correct": "triangle"
+  },
+  {
+    "id": "e012",
+    "type": "shape",
+    "prompt": "A sun is shaped like a...?",
+    "visual": "☀️",
+    "answerOptions": [
+      "circle",
+      "triangle",
+      "square"
+    ],
+    "correct": "circle"
+  },
+  {
+    "id": "e013",
+    "type": "color",
+    "prompt": "Which one is RED?",
+    "visual": "🔴 🟡 🔵",
+    "answerOptions": [
+      "red",
+      "yellow",
+      "blue"
+    ],
+    "correct": "red"
+  },
+  {
+    "id": "e014",
+    "type": "color",
+    "prompt": "Which one is YELLOW?",
+    "visual": "🔴 🟡 🔵",
+    "answerOptions": [
+      "red",
+      "yellow",
+      "blue"
+    ],
+    "correct": "yellow"
+  },
+  {
+    "id": "e015",
+    "type": "color",
+    "prompt": "Which one is BLUE?",
+    "visual": "🔴 🟡 🔵",
+    "answerOptions": [
+      "red",
+      "yellow",
+      "blue"
+    ],
+    "correct": "blue"
+  },
+  {
+    "id": "e016",
+    "type": "color",
+    "prompt": "What color is 🍎?",
+    "visual": "🍎",
+    "answerOptions": [
+      "red",
+      "yellow",
+      "green"
+    ],
+    "correct": "red"
+  },
+  {
+    "id": "e017",
+    "type": "color",
+    "prompt": "What color is 🌟?",
+    "visual": "🌟",
+    "answerOptions": [
+      "red",
+      "yellow",
+      "blue"
+    ],
+    "correct": "yellow"
+  },
+  {
+    "id": "e018",
+    "type": "color",
+    "prompt": "What color is 🌿?",
+    "visual": "🌿",
+    "answerOptions": [
+      "red",
+      "yellow",
+      "green"
+    ],
+    "correct": "green"
+  },
+  {
+    "id": "e019",
+    "type": "more",
+    "prompt": "Which group has MORE?",
+    "visual": "Group A: 🍎🍎🍎  vs  Group B: 🍎🍎🍎🍎🍎",
+    "answerOptions": [
+      "Group A",
+      "Group B",
+      "Same"
+    ],
+    "correct": "Group B"
+  },
+  {
+    "id": "e020",
+    "type": "more",
+    "prompt": "Which group has MORE?",
+    "visual": "Group A: 🌟🌟🌟🌟🌟🌟  vs  Group B: 🌟🌟🌟",
+    "answerOptions": [
+      "Group A",
+      "Group B",
+      "Same"
+    ],
+    "correct": "Group A"
+  },
+  {
+    "id": "e021",
+    "type": "more",
+    "prompt": "Which group has MORE?",
+    "visual": "Group A: 🐸🐸  vs  Group B: 🐸🐸🐸🐸🐸🐸🐸",
+    "answerOptions": [
+      "Group A",
+      "Group B",
+      "Same"
+    ],
+    "correct": "Group B"
+  },
+  {
+    "id": "e022",
+    "type": "more",
+    "prompt": "Which group has MORE?",
+    "visual": "Group A: 🍌🍌🍌🍌  vs  Group B: 🍌🍌🍌🍌",
+    "answerOptions": [
+      "Group A",
+      "Group B",
+      "Same"
+    ],
+    "correct": "Same"
+  },
+  {
+    "id": "e023",
+    "type": "less",
+    "prompt": "Which group has LESS?",
+    "visual": "Group A: 🦋🦋🦋🦋🦋  vs  Group B: 🦋🦋",
+    "answerOptions": [
+      "Group A",
+      "Group B",
+      "Same"
+    ],
+    "correct": "Group B"
+  },
+  {
+    "id": "e024",
+    "type": "less",
+    "prompt": "Which group has LESS?",
+    "visual": "Group A: 🐝🐝🐝🐝  vs  Group B: 🐝🐝🐝🐝🐝🐝",
+    "answerOptions": [
+      "Group A",
+      "Group B",
+      "Same"
+    ],
+    "correct": "Group A"
+  },
+  {
+    "id": "e025",
+    "type": "less",
+    "prompt": "Which group has LESS?",
+    "visual": "Group A: 🍓🍓🍓  vs  Group B: 🍓🍓🍓",
+    "answerOptions": [
+      "Group A",
+      "Group B",
+      "Same"
+    ],
+    "correct": "Same"
+  },
+  {
+    "id": "e026",
+    "type": "shape",
+    "prompt": "A window is shaped like a...?",
+    "visual": "🪟",
+    "answerOptions": [
+      "circle",
+      "triangle",
+      "square"
+    ],
+    "correct": "square"
+  },
+  {
+    "id": "e027",
+    "type": "shape",
+    "prompt": "A clock face is shaped like a...?",
+    "visual": "🕐",
+    "answerOptions": [
+      "circle",
+      "triangle",
+      "square"
+    ],
+    "correct": "circle"
+  },
+  {
+    "id": "e028",
+    "type": "color",
+    "prompt": "What color is 🍋?",
+    "visual": "🍋",
+    "answerOptions": [
+      "red",
+      "yellow",
+      "green"
+    ],
+    "correct": "yellow"
+  },
+  {
+    "id": "e029",
+    "type": "count",
+    "prompt": "How many 🦜 parrots?",
+    "visual": "🦜🦜🦜",
+    "answerOptions": [
+      1,
+      3,
+      4
+    ],
+    "correct": 3
+  },
+  {
+    "id": "e030",
+    "type": "count",
+    "prompt": "How many 🐞 ladybugs?",
+    "visual": "🐞🐞🐞🐞🐞",
+    "answerOptions": [
+      4,
+      5,
+      7
+    ],
+    "correct": 5
+  },
+  {
+    "id": "e031",
+    "type": "count",
+    "prompt": "How many 🍇 grapes?",
+    "visual": "🍇🍇🍇🍇🍇🍇🍇",
+    "answerOptions": [
+      5,
+      7,
+      8
+    ],
+    "correct": 7
+  },
+  {
+    "id": "e032",
+    "type": "count",
+    "prompt": "How many 🐦 birds?",
+    "visual": "🐦🐦🐦🐦🐦🐦🐦🐦🐦",
+    "answerOptions": [
+      8,
+      9,
+      10
+    ],
+    "correct": 9
+  },
+  {
+    "id": "e033",
+    "type": "count",
+    "prompt": "How many 🐢 turtles?",
+    "visual": "🐢🐢🐢🐢🐢🐢🐢🐢🐢🐢",
+    "answerOptions": [
+      9,
+      10,
+      11
+    ],
+    "correct": 10
+  },
+  {
+    "id": "e034",
+    "type": "shape",
+    "prompt": "A book is shaped like a...?",
+    "visual": "📖",
+    "answerOptions": [
+      "circle",
+      "triangle",
+      "square"
+    ],
+    "correct": "square"
+  },
+  {
+    "id": "e035",
+    "type": "shape",
+    "prompt": "A slice of watermelon is shaped like a...?",
+    "visual": "🍉",
+    "answerOptions": [
+      "circle",
+      "triangle",
+      "square"
+    ],
+    "correct": "triangle"
+  },
+  {
+    "id": "e036",
+    "type": "color",
+    "prompt": "What color is 🍇?",
+    "visual": "🍇",
+    "answerOptions": [
+      "purple",
+      "yellow",
+      "green"
+    ],
+    "correct": "purple"
+  },
+  {
+    "id": "e037",
+    "type": "color",
+    "prompt": "What color is 🍊?",
+    "visual": "🍊",
+    "answerOptions": [
+      "orange",
+      "red",
+      "yellow"
+    ],
+    "correct": "orange"
+  },
+  {
+    "id": "e038",
+    "type": "more",
+    "prompt": "Which group has MORE?",
+    "visual": "Group A: 🐦🐦🐦🐦🐦🐦🐦🐦  vs  Group B: 🐦🐦🐦🐦",
+    "answerOptions": [
+      "Group A",
+      "Group B",
+      "Same"
+    ],
+    "correct": "Group A"
+  },
+  {
+    "id": "e039",
+    "type": "less",
+    "prompt": "Which group has LESS?",
+    "visual": "Group A: 🍇🍇🍇🍇🍇  vs  Group B: 🍇🍇🍇",
+    "answerOptions": [
+      "Group A",
+      "Group B",
+      "Same"
+    ],
+    "correct": "Group B"
+  },
+  {
+    "id": "e040",
+    "type": "count",
+    "prompt": "How many 🦖 dinosaurs?",
+    "visual": "🦖🦖🦖🦖🦖🦖",
+    "answerOptions": [
+      5,
+      6,
+      8
+    ],
+    "correct": 6
+  },
+  {
+    "id": "e041",
+    "type": "count",
+    "prompt": "How many 🍑 peaches?",
+    "visual": "🍑🍑🍑",
+    "answerOptions": [
+      2,
+      3,
+      5
+    ],
+    "correct": 3
+  },
+  {
+    "id": "e042",
+    "type": "count",
+    "prompt": "How many 🥕 carrots?",
+    "visual": "🥕🥕🥕🥕",
+    "answerOptions": [
+      3,
+      4,
+      6
+    ],
+    "correct": 4
+  },
+  {
+    "id": "e043",
+    "type": "count",
+    "prompt": "How many 🍭 lollipops?",
+    "visual": "🍭🍭",
+    "answerOptions": [
+      1,
+      2,
+      4
+    ],
+    "correct": 2
+  },
+  {
+    "id": "e044",
+    "type": "count",
+    "prompt": "How many 🌼 flowers?",
+    "visual": "🌼🌼🌼🌼🌼🌼🌼🌼",
+    "answerOptions": [
+      7,
+      8,
+      10
+    ],
+    "correct": 8
+  },
+  {
+    "id": "e045",
+    "type": "count",
+    "prompt": "How many 🐳 whales?",
+    "visual": "🐳",
+    "answerOptions": [
+      1,
+      2,
+      6
+    ],
+    "correct": 1
+  },
+  {
+    "id": "e046",
+    "type": "count",
+    "prompt": "How many 🦔 hedgehogs?",
+    "visual": "🦔🦔🦔🦔🦔🦔🦔🦔🦔",
+    "answerOptions": [
+      8,
+      9,
+      11
+    ],
+    "correct": 9
+  },
+  {
+    "id": "e047",
+    "type": "count",
+    "prompt": "How many 🐿️ squirrels?",
+    "visual": "🐿️🐿️🐿️🐿️🐿️🐿️🐿️🐿️🐿️🐿️🐿️",
+    "answerOptions": [
+      10,
+      11,
+      12
+    ],
+    "correct": 11
+  },
+  {
+    "id": "e048",
+    "type": "count",
+    "prompt": "How many 🦢 swans?",
+    "visual": "🦢🦢🦢🦢",
+    "answerOptions": [
+      2,
+      4,
+      5
+    ],
+    "correct": 4
+  },
+  {
+    "id": "e049",
+    "type": "count",
+    "prompt": "How many 🦩 flamingos?",
+    "visual": "🦩🦩🦩🦩🦩",
+    "answerOptions": [
+      3,
+      5,
+      6
+    ],
+    "correct": 5
+  },
+  {
+    "id": "e050",
+    "type": "count",
+    "prompt": "How many 🍄 mushrooms?",
+    "visual": "🍄🍄🍄🍄🍄🍄",
+    "answerOptions": [
+      4,
+      6,
+      8
+    ],
+    "correct": 6
+  },
+  {
+    "id": "e051",
+    "type": "shape",
+    "prompt": "A slice of cheese is shaped like a...?",
+    "visual": "🧀",
+    "answerOptions": [
+      "circle",
+      "triangle",
+      "rectangle"
+    ],
+    "correct": "triangle"
+  },
+  {
+    "id": "e052",
+    "type": "shape",
+    "prompt": "A door is shaped like a...?",
+    "visual": "🚪",
+    "answerOptions": [
+      "square",
+      "rectangle",
+      "circle"
+    ],
+    "correct": "rectangle"
+  },
+  {
+    "id": "e053",
+    "type": "shape",
+    "prompt": "A stop sign is shaped like a...?",
+    "visual": "🛑",
+    "answerOptions": [
+      "circle",
+      "square",
+      "octagon"
+    ],
+    "correct": "octagon"
+  },
+  {
+    "id": "e054",
+    "type": "shape",
+    "prompt": "Which shape is a rectangle?",
+    "visual": "🟩 🟦 🔺",
+    "answerOptions": [
+      "rectangle",
+      "triangle",
+      "circle"
+    ],
+    "correct": "rectangle"
+  },
+  {
+    "id": "e055",
+    "type": "shape",
+    "prompt": "A dice is shaped like a...?",
+    "visual": "🎲",
+    "answerOptions": [
+      "square",
+      "cube",
+      "circle"
+    ],
+    "correct": "cube"
+  },
+  {
+    "id": "e056",
+    "type": "color",
+    "prompt": "What color is 🍆?",
+    "visual": "🍆",
+    "answerOptions": [
+      "purple",
+      "green",
+      "orange"
+    ],
+    "correct": "purple"
+  },
+  {
+    "id": "e057",
+    "type": "color",
+    "prompt": "What color is 🌸?",
+    "visual": "🌸",
+    "answerOptions": [
+      "pink",
+      "blue",
+      "yellow"
+    ],
+    "correct": "pink"
+  },
+  {
+    "id": "e058",
+    "type": "color",
+    "prompt": "What color is 🐨?",
+    "visual": "🐨",
+    "answerOptions": [
+      "grey",
+      "brown",
+      "white"
+    ],
+    "correct": "grey"
+  },
+  {
+    "id": "e059",
+    "type": "color",
+    "prompt": "What color is ⚫?",
+    "visual": "⚫",
+    "answerOptions": [
+      "black",
+      "white",
+      "grey"
+    ],
+    "correct": "black"
+  },
+  {
+    "id": "e060",
+    "type": "color",
+    "prompt": "What color is 🎃?",
+    "visual": "🎃",
+    "answerOptions": [
+      "orange",
+      "yellow",
+      "red"
+    ],
+    "correct": "orange"
+  },
+  {
+    "id": "e061",
+    "type": "more",
+    "prompt": "Which group has MORE?",
+    "visual": "Group A: 🍑🍑🍑🍑🍑🍑  vs  Group B: 🍑🍑",
+    "answerOptions": [
+      "Group A",
+      "Group B",
+      "Same"
+    ],
+    "correct": "Group A"
+  },
+  {
+    "id": "e062",
+    "type": "more",
+    "prompt": "Which group has MORE?",
+    "visual": "Group A: 🦔🦔  vs  Group B: 🦔🦔🦔🦔🦔",
+    "answerOptions": [
+      "Group A",
+      "Group B",
+      "Same"
+    ],
+    "correct": "Group B"
+  },
+  {
+    "id": "e063",
+    "type": "more",
+    "prompt": "Which group has MORE?",
+    "visual": "Group A: 🌼🌼🌼🌼  vs  Group B: 🌼🌼🌼🌼",
+    "answerOptions": [
+      "Group A",
+      "Group B",
+      "Same"
+    ],
+    "correct": "Same"
+  },
+  {
+    "id": "e064",
+    "type": "less",
+    "prompt": "Which group has LESS?",
+    "visual": "Group A: 🍭🍭🍭🍭🍭🍭  vs  Group B: 🍭🍭",
+    "answerOptions": [
+      "Group A",
+      "Group B",
+      "Same"
+    ],
+    "correct": "Group B"
+  },
+  {
+    "id": "e065",
+    "type": "less",
+    "prompt": "Which group has LESS?",
+    "visual": "Group A: 🦢🦢🦢  vs  Group B: 🦢🦢🦢",
+    "answerOptions": [
+      "Group A",
+      "Group B",
+      "Same"
+    ],
+    "correct": "Same"
+  }
 ]

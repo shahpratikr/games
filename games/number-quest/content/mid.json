@@ -1,42 +1,727 @@
 [
-  { "id": "m001", "type": "word_problem", "prompt": "Sam has 145 🍎 apples and buys 123 more. How many apples does Sam have now?", "answerOptions": [268, 269, 270], "correct": 268 },
-  { "id": "m002", "type": "word_problem", "prompt": "There are 256 🐸 frogs on lily pads. 87 hop away. How many frogs are left?", "answerOptions": [169, 170, 175], "correct": 169 },
-  { "id": "m003", "type": "word_problem", "prompt": "Maya collects 234 🌟 stars in a jar. She adds 156 more. How many stars does she have?", "answerOptions": [390, 389, 395], "correct": 390 },
-  { "id": "m004", "type": "arithmetic", "prompt": "245 + 178 = ?", "answerOptions": [413, 423, 438], "correct": 423 },
-  { "id": "m005", "type": "arithmetic", "prompt": "512 - 247 = ?", "answerOptions": [255, 265, 285], "correct": 265 },
-  { "id": "m006", "type": "arithmetic", "prompt": "298 + 156 = ?", "answerOptions": [444, 454, 464], "correct": 454 },
-  { "id": "m007", "type": "word_problem", "prompt": "A basket has 378 🍓 strawberries. Kids eat 145. How many are left?", "answerOptions": [233, 234, 240], "correct": 233 },
-  { "id": "m008", "type": "arithmetic", "prompt": "456 - 189 = ?", "answerOptions": [247, 267, 277], "correct": 267 },
-  { "id": "m009", "type": "word_problem", "prompt": "Tom counts 234 🦋 butterflies in the morning and 156 in the afternoon. How many butterflies in total?", "answerOptions": [390, 391, 400], "correct": 390 },
-  { "id": "m010", "type": "word_problem", "prompt": "A pond has 289 🐠 fish. 134 more swim in. How many fish are in the pond?", "answerOptions": [423, 422, 430], "correct": 423 },
-  { "id": "m011", "type": "triple_addition", "prompt": "123 + 145 + 98 = ?", "answerOptions": [366, 365, 375], "correct": 366 },
-  { "id": "m012", "type": "triple_addition", "prompt": "234 + 156 + 89 = ?", "answerOptions": [479, 480, 485], "correct": 479 },
-  { "id": "m013", "type": "triple_addition", "prompt": "178 + 267 + 145 = ?", "answerOptions": [590, 589, 600], "correct": 590 },
-  { "id": "m014", "type": "word_problem", "prompt": "Lily plants 312 🌺 flowers on Monday, 156 on Wednesday, and 178 on Friday. How many flowers in total?", "answerOptions": [646, 645, 655], "correct": 646 },
-  { "id": "m015", "type": "triple_addition", "prompt": "289 + 134 + 245 = ?", "answerOptions": [668, 669, 675], "correct": 668 },
-  { "id": "m016", "type": "word_problem", "prompt": "A store sells 234 books on Monday, 198 on Tuesday, and 267 on Wednesday. How many books in total?", "answerOptions": [699, 700, 710], "correct": 699 },
-  { "id": "m017", "type": "arithmetic", "prompt": "734 - 289 = ?", "answerOptions": [425, 445, 455], "correct": 445 },
-  { "id": "m018", "type": "word_problem", "prompt": "A farmer has 456 🍌 bananas. He sells 267. How many bananas remain?", "answerOptions": [189, 190, 200], "correct": 189 },
-  { "id": "m019", "type": "word_problem", "prompt": "Three friends collect 156 🍒 cherries, 234 cherries, and 178 cherries. How many in total?", "answerOptions": [568, 569, 575], "correct": 568 },
-  { "id": "m020", "type": "arithmetic", "prompt": "567 + 234 = ?", "answerOptions": [781, 801, 821], "correct": 801 },
-  { "id": "m021", "type": "comparison", "prompt": "Which is greater? 345 or 278?", "visual": "345 vs 278", "answerOptions": [345, 278, "Equal"], "correct": 345 },
-  { "id": "m022", "type": "comparison", "prompt": "Which is greater? 189 or 198?", "visual": "189 vs 198", "answerOptions": [189, 198, "Equal"], "correct": 198 },
-  { "id": "m023", "type": "word_problem", "prompt": "A zoo has 378 🐒 monkeys. 145 move to another zoo. How many monkeys are left?", "answerOptions": [233, 234, 240], "correct": 233 },
-  { "id": "m024", "type": "arithmetic", "prompt": "345 + 289 = ?", "answerOptions": [614, 634, 654], "correct": 634 },
-  { "id": "m025", "type": "triple_addition", "prompt": "167 + 289 + 234 = ?", "answerOptions": [690, 689, 700], "correct": 690 },
-  { "id": "m026", "type": "word_problem", "prompt": "Zoe collects 423 🌿 leaves in fall. She uses 156 for a craft. How many does she have left?", "answerOptions": [267, 268, 275], "correct": 267 },
-  { "id": "m027", "type": "comparison", "prompt": "Which is smaller? 234 or 243?", "visual": "234 vs 243", "answerOptions": [234, 243, "Equal"], "correct": 234 },
-  { "id": "m028", "type": "arithmetic", "prompt": "678 - 234 = ?", "answerOptions": [414, 444, 464], "correct": 444 },
-  { "id": "m029", "type": "word_problem", "prompt": "Three teams score 189 points, 267 points, and 134 points. What is the total?", "answerOptions": [590, 591, 600], "correct": 590 },
-  { "id": "m030", "type": "comparison", "prompt": "Which is greater? 512 or 521?", "visual": "512 vs 521", "answerOptions": [512, 521, "Equal"], "correct": 521 },
-  { "id": "m031", "type": "word_problem", "prompt": "A library has 342 📚 books. It receives 178 more. How many books now?", "answerOptions": [510, 520, 530], "correct": 520 },
-  { "id": "m032", "type": "arithmetic", "prompt": "623 - 348 = ?", "answerOptions": [265, 275, 285], "correct": 275 },
-  { "id": "m033", "type": "triple_addition", "prompt": "145 + 267 + 198 = ?", "answerOptions": [600, 610, 620], "correct": 610 },
-  { "id": "m034", "type": "comparison", "prompt": "Which is smaller? 456 or 465?", "visual": "456 vs 465", "answerOptions": [456, 465, "Equal"], "correct": 456 },
-  { "id": "m035", "type": "word_problem", "prompt": "A garden has 289 🌷 tulips. 123 more bloom. How many tulips are there in total?", "answerOptions": [402, 412, 422], "correct": 412 },
-  { "id": "m036", "type": "arithmetic", "prompt": "789 - 456 = ?", "answerOptions": [323, 333, 343], "correct": 333 },
-  { "id": "m037", "type": "word_problem", "prompt": "Three classes have 145, 189, and 212 students. How many students are there in total?", "answerOptions": [536, 546, 556], "correct": 546 },
-  { "id": "m038", "type": "comparison", "prompt": "Which is greater? 678 or 687?", "visual": "678 vs 687", "answerOptions": [678, 687, "Equal"], "correct": 687 },
-  { "id": "m039", "type": "triple_addition", "prompt": "176 + 289 + 154 = ?", "answerOptions": [609, 619, 629], "correct": 619 },
-  { "id": "m040", "type": "word_problem", "prompt": "A farm has 612 🐔 chickens. 245 are sold. How many chickens remain?", "answerOptions": [357, 367, 377], "correct": 367 }
+  {
+    "id": "m001",
+    "type": "word_problem",
+    "prompt": "Sam has 145 🍎 apples and buys 123 more. How many apples does Sam have now?",
+    "answerOptions": [
+      268,
+      269,
+      270
+    ],
+    "correct": 268
+  },
+  {
+    "id": "m002",
+    "type": "word_problem",
+    "prompt": "There are 256 🐸 frogs on lily pads. 87 hop away. How many frogs are left?",
+    "answerOptions": [
+      169,
+      170,
+      175
+    ],
+    "correct": 169
+  },
+  {
+    "id": "m003",
+    "type": "word_problem",
+    "prompt": "Maya collects 234 🌟 stars in a jar. She adds 156 more. How many stars does she have?",
+    "answerOptions": [
+      390,
+      389,
+      395
+    ],
+    "correct": 390
+  },
+  {
+    "id": "m004",
+    "type": "arithmetic",
+    "prompt": "245 + 178 = ?",
+    "answerOptions": [
+      413,
+      423,
+      438
+    ],
+    "correct": 423
+  },
+  {
+    "id": "m005",
+    "type": "arithmetic",
+    "prompt": "512 - 247 = ?",
+    "answerOptions": [
+      255,
+      265,
+      285
+    ],
+    "correct": 265
+  },
+  {
+    "id": "m006",
+    "type": "arithmetic",
+    "prompt": "298 + 156 = ?",
+    "answerOptions": [
+      444,
+      454,
+      464
+    ],
+    "correct": 454
+  },
+  {
+    "id": "m007",
+    "type": "word_problem",
+    "prompt": "A basket has 378 🍓 strawberries. Kids eat 145. How many are left?",
+    "answerOptions": [
+      233,
+      234,
+      240
+    ],
+    "correct": 233
+  },
+  {
+    "id": "m008",
+    "type": "arithmetic",
+    "prompt": "456 - 189 = ?",
+    "answerOptions": [
+      247,
+      267,
+      277
+    ],
+    "correct": 267
+  },
+  {
+    "id": "m009",
+    "type": "word_problem",
+    "prompt": "Tom counts 234 🦋 butterflies in the morning and 156 in the afternoon. How many butterflies in total?",
+    "answerOptions": [
+      390,
+      391,
+      400
+    ],
+    "correct": 390
+  },
+  {
+    "id": "m010",
+    "type": "word_problem",
+    "prompt": "A pond has 289 🐠 fish. 134 more swim in. How many fish are in the pond?",
+    "answerOptions": [
+      423,
+      422,
+      430
+    ],
+    "correct": 423
+  },
+  {
+    "id": "m011",
+    "type": "triple_addition",
+    "prompt": "123 + 145 + 98 = ?",
+    "answerOptions": [
+      366,
+      365,
+      375
+    ],
+    "correct": 366
+  },
+  {
+    "id": "m012",
+    "type": "triple_addition",
+    "prompt": "234 + 156 + 89 = ?",
+    "answerOptions": [
+      479,
+      480,
+      485
+    ],
+    "correct": 479
+  },
+  {
+    "id": "m013",
+    "type": "triple_addition",
+    "prompt": "178 + 267 + 145 = ?",
+    "answerOptions": [
+      590,
+      589,
+      600
+    ],
+    "correct": 590
+  },
+  {
+    "id": "m014",
+    "type": "word_problem",
+    "prompt": "Lily plants 312 🌺 flowers on Monday, 156 on Wednesday, and 178 on Friday. How many flowers in total?",
+    "answerOptions": [
+      646,
+      645,
+      655
+    ],
+    "correct": 646
+  },
+  {
+    "id": "m015",
+    "type": "triple_addition",
+    "prompt": "289 + 134 + 245 = ?",
+    "answerOptions": [
+      668,
+      669,
+      675
+    ],
+    "correct": 668
+  },
+  {
+    "id": "m016",
+    "type": "word_problem",
+    "prompt": "A store sells 234 books on Monday, 198 on Tuesday, and 267 on Wednesday. How many books in total?",
+    "answerOptions": [
+      699,
+      700,
+      710
+    ],
+    "correct": 699
+  },
+  {
+    "id": "m017",
+    "type": "arithmetic",
+    "prompt": "734 - 289 = ?",
+    "answerOptions": [
+      425,
+      445,
+      455
+    ],
+    "correct": 445
+  },
+  {
+    "id": "m018",
+    "type": "word_problem",
+    "prompt": "A farmer has 456 🍌 bananas. He sells 267. How many bananas remain?",
+    "answerOptions": [
+      189,
+      190,
+      200
+    ],
+    "correct": 189
+  },
+  {
+    "id": "m019",
+    "type": "word_problem",
+    "prompt": "Three friends collect 156 🍒 cherries, 234 cherries, and 178 cherries. How many in total?",
+    "answerOptions": [
+      568,
+      569,
+      575
+    ],
+    "correct": 568
+  },
+  {
+    "id": "m020",
+    "type": "arithmetic",
+    "prompt": "567 + 234 = ?",
+    "answerOptions": [
+      781,
+      801,
+      821
+    ],
+    "correct": 801
+  },
+  {
+    "id": "m021",
+    "type": "comparison",
+    "prompt": "Which is greater? 345 or 278?",
+    "visual": "345 vs 278",
+    "answerOptions": [
+      345,
+      278,
+      "Equal"
+    ],
+    "correct": 345
+  },
+  {
+    "id": "m022",
+    "type": "comparison",
+    "prompt": "Which is greater? 189 or 198?",
+    "visual": "189 vs 198",
+    "answerOptions": [
+      189,
+      198,
+      "Equal"
+    ],
+    "correct": 198
+  },
+  {
+    "id": "m023",
+    "type": "word_problem",
+    "prompt": "A zoo has 378 🐒 monkeys. 145 move to another zoo. How many monkeys are left?",
+    "answerOptions": [
+      232,
+      233,
+      245
+    ],
+    "correct": 233
+  },
+  {
+    "id": "m024",
+    "type": "arithmetic",
+    "prompt": "345 + 289 = ?",
+    "answerOptions": [
+      614,
+      634,
+      654
+    ],
+    "correct": 634
+  },
+  {
+    "id": "m025",
+    "type": "triple_addition",
+    "prompt": "167 + 289 + 234 = ?",
+    "answerOptions": [
+      690,
+      689,
+      700
+    ],
+    "correct": 690
+  },
+  {
+    "id": "m026",
+    "type": "word_problem",
+    "prompt": "Zoe collects 423 🌿 leaves in fall. She uses 156 for a craft. How many does she have left?",
+    "answerOptions": [
+      267,
+      268,
+      275
+    ],
+    "correct": 267
+  },
+  {
+    "id": "m027",
+    "type": "comparison",
+    "prompt": "Which is smaller? 234 or 243?",
+    "visual": "234 vs 243",
+    "answerOptions": [
+      234,
+      243,
+      "Equal"
+    ],
+    "correct": 234
+  },
+  {
+    "id": "m028",
+    "type": "arithmetic",
+    "prompt": "678 - 234 = ?",
+    "answerOptions": [
+      414,
+      444,
+      464
+    ],
+    "correct": 444
+  },
+  {
+    "id": "m029",
+    "type": "word_problem",
+    "prompt": "Three teams score 189 points, 267 points, and 134 points. What is the total?",
+    "answerOptions": [
+      590,
+      591,
+      600
+    ],
+    "correct": 590
+  },
+  {
+    "id": "m030",
+    "type": "comparison",
+    "prompt": "Which is greater? 512 or 521?",
+    "visual": "512 vs 521",
+    "answerOptions": [
+      512,
+      521,
+      "Equal"
+    ],
+    "correct": 521
+  },
+  {
+    "id": "m031",
+    "type": "word_problem",
+    "prompt": "A library has 342 📚 books. It receives 178 more. How many books now?",
+    "answerOptions": [
+      510,
+      520,
+      530
+    ],
+    "correct": 520
+  },
+  {
+    "id": "m032",
+    "type": "arithmetic",
+    "prompt": "623 - 348 = ?",
+    "answerOptions": [
+      265,
+      275,
+      285
+    ],
+    "correct": 275
+  },
+  {
+    "id": "m033",
+    "type": "triple_addition",
+    "prompt": "145 + 267 + 198 = ?",
+    "answerOptions": [
+      600,
+      610,
+      620
+    ],
+    "correct": 610
+  },
+  {
+    "id": "m034",
+    "type": "comparison",
+    "prompt": "Which is smaller? 456 or 465?",
+    "visual": "456 vs 465",
+    "answerOptions": [
+      456,
+      465,
+      "Equal"
+    ],
+    "correct": 456
+  },
+  {
+    "id": "m035",
+    "type": "word_problem",
+    "prompt": "A garden has 289 🌷 tulips. 123 more bloom. How many tulips are there in total?",
+    "answerOptions": [
+      402,
+      412,
+      422
+    ],
+    "correct": 412
+  },
+  {
+    "id": "m036",
+    "type": "arithmetic",
+    "prompt": "789 - 456 = ?",
+    "answerOptions": [
+      323,
+      333,
+      343
+    ],
+    "correct": 333
+  },
+  {
+    "id": "m037",
+    "type": "word_problem",
+    "prompt": "Three classes have 145, 189, and 212 students. How many students are there in total?",
+    "answerOptions": [
+      536,
+      546,
+      556
+    ],
+    "correct": 546
+  },
+  {
+    "id": "m038",
+    "type": "comparison",
+    "prompt": "Which is greater? 678 or 687?",
+    "visual": "678 vs 687",
+    "answerOptions": [
+      678,
+      687,
+      "Equal"
+    ],
+    "correct": 687
+  },
+  {
+    "id": "m039",
+    "type": "triple_addition",
+    "prompt": "176 + 289 + 154 = ?",
+    "answerOptions": [
+      609,
+      619,
+      629
+    ],
+    "correct": 619
+  },
+  {
+    "id": "m040",
+    "type": "word_problem",
+    "prompt": "A farm has 612 🐔 chickens. 245 are sold. How many chickens remain?",
+    "answerOptions": [
+      357,
+      367,
+      377
+    ],
+    "correct": 367
+  },
+  {
+    "id": "m041",
+    "type": "arithmetic",
+    "prompt": "356 + 289 = ?",
+    "answerOptions": [
+      635,
+      645,
+      655
+    ],
+    "correct": 645
+  },
+  {
+    "id": "m042",
+    "type": "arithmetic",
+    "prompt": "842 - 356 = ?",
+    "answerOptions": [
+      476,
+      486,
+      496
+    ],
+    "correct": 486
+  },
+  {
+    "id": "m043",
+    "type": "word_problem",
+    "prompt": "A garden has 267 🌻 sunflowers. 189 more are planted. How many sunflowers in total?",
+    "answerOptions": [
+      446,
+      456,
+      466
+    ],
+    "correct": 456
+  },
+  {
+    "id": "m044",
+    "type": "word_problem",
+    "prompt": "A truck carries 534 🍊 oranges. 178 are delivered. How many oranges are left?",
+    "answerOptions": [
+      346,
+      356,
+      366
+    ],
+    "correct": 356
+  },
+  {
+    "id": "m045",
+    "type": "triple_addition",
+    "prompt": "213 + 156 + 187 = ?",
+    "answerOptions": [
+      546,
+      556,
+      566
+    ],
+    "correct": 556
+  },
+  {
+    "id": "m046",
+    "type": "arithmetic",
+    "prompt": "489 + 267 = ?",
+    "answerOptions": [
+      746,
+      756,
+      766
+    ],
+    "correct": 756
+  },
+  {
+    "id": "m047",
+    "type": "word_problem",
+    "prompt": "A theater has 612 seats. 245 are empty. How many seats are filled?",
+    "answerOptions": [
+      357,
+      367,
+      378
+    ],
+    "correct": 367
+  },
+  {
+    "id": "m048",
+    "type": "comparison",
+    "prompt": "Which is greater? 723 or 732?",
+    "visual": "723 vs 732",
+    "answerOptions": [
+      723,
+      732,
+      "Equal"
+    ],
+    "correct": 732
+  },
+  {
+    "id": "m049",
+    "type": "arithmetic",
+    "prompt": "912 - 345 = ?",
+    "answerOptions": [
+      557,
+      567,
+      577
+    ],
+    "correct": 567
+  },
+  {
+    "id": "m050",
+    "type": "word_problem",
+    "prompt": "A bakery makes 178 🍞 loaves on Monday and 234 on Tuesday. How many loaves in total?",
+    "answerOptions": [
+      403,
+      412,
+      422
+    ],
+    "correct": 412
+  },
+  {
+    "id": "m051",
+    "type": "triple_addition",
+    "prompt": "198 + 245 + 167 = ?",
+    "answerOptions": [
+      600,
+      610,
+      619
+    ],
+    "correct": 610
+  },
+  {
+    "id": "m052",
+    "type": "word_problem",
+    "prompt": "A stadium has 845 fans. 367 leave early. How many fans remain?",
+    "answerOptions": [
+      468,
+      478,
+      488
+    ],
+    "correct": 478
+  },
+  {
+    "id": "m053",
+    "type": "comparison",
+    "prompt": "Which is smaller? 561 or 516?",
+    "visual": "561 vs 516",
+    "answerOptions": [
+      561,
+      516,
+      "Equal"
+    ],
+    "correct": 516
+  },
+  {
+    "id": "m054",
+    "type": "arithmetic",
+    "prompt": "378 + 456 = ?",
+    "answerOptions": [
+      824,
+      834,
+      844
+    ],
+    "correct": 834
+  },
+  {
+    "id": "m055",
+    "type": "word_problem",
+    "prompt": "A shop has 456 🧸 toys. It sells 178 in a sale. How many toys are left?",
+    "answerOptions": [
+      268,
+      278,
+      288
+    ],
+    "correct": 278
+  },
+  {
+    "id": "m056",
+    "type": "triple_addition",
+    "prompt": "245 + 178 + 213 = ?",
+    "answerOptions": [
+      626,
+      636,
+      646
+    ],
+    "correct": 636
+  },
+  {
+    "id": "m057",
+    "type": "arithmetic",
+    "prompt": "567 - 289 = ?",
+    "answerOptions": [
+      268,
+      278,
+      287
+    ],
+    "correct": 278
+  },
+  {
+    "id": "m058",
+    "type": "word_problem",
+    "prompt": "A parking lot has 234 cars. 156 more arrive. How many cars are in the lot now?",
+    "answerOptions": [
+      380,
+      390,
+      400
+    ],
+    "correct": 390
+  },
+  {
+    "id": "m059",
+    "type": "comparison",
+    "prompt": "Which is greater? 645 or 654?",
+    "visual": "645 vs 654",
+    "answerOptions": [
+      645,
+      654,
+      "Equal"
+    ],
+    "correct": 654
+  },
+  {
+    "id": "m060",
+    "type": "word_problem",
+    "prompt": "A school has 389 📓 notebooks. It buys 245 more. How many notebooks in total?",
+    "answerOptions": [
+      624,
+      634,
+      644
+    ],
+    "correct": 634
+  },
+  {
+    "id": "m061",
+    "type": "arithmetic",
+    "prompt": "723 - 456 = ?",
+    "answerOptions": [
+      257,
+      267,
+      277
+    ],
+    "correct": 267
+  },
+  {
+    "id": "m062",
+    "type": "triple_addition",
+    "prompt": "156 + 234 + 289 = ?",
+    "answerOptions": [
+      669,
+      679,
+      689
+    ],
+    "correct": 679
+  },
+  {
+    "id": "m063",
+    "type": "word_problem",
+    "prompt": "A vineyard picks 512 🍇 grape baskets. 234 are sold. How many baskets remain?",
+    "answerOptions": [
+      267,
+      278,
+      288
+    ],
+    "correct": 278
+  },
+  {
+    "id": "m064",
+    "type": "comparison",
+    "prompt": "Which is smaller? 812 or 821?",
+    "visual": "812 vs 821",
+    "answerOptions": [
+      812,
+      821,
+      "Equal"
+    ],
+    "correct": 812
+  },
+  {
+    "id": "m065",
+    "type": "word_problem",
+    "prompt": "A market sells 345 🥕 carrots in the morning and 267 in the afternoon. How many carrots in total?",
+    "answerOptions": [
+      602,
+      612,
+      622
+    ],
+    "correct": 612
+  }
 ]

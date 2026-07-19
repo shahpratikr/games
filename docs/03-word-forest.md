@@ -14,7 +14,7 @@ A tile/path adventure (same family of mechanic as Number Quest) themed as a fore
   { "id": "e002", "type": "letter_id", "prompt": "Find the letter B", "answerOptions": ["D","B","P"], "correct": "B" }
 ]
 ```
-Minimum 20 items. Types: letter-to-picture matching (first letter of a shown object), uppercase/lowercase matching, simple letter identification.
+Minimum 40 items. Types: letter-to-picture matching (first letter of a shown object), uppercase/lowercase matching, simple letter identification.
 
 **`content/mid.json` (age 7)** — spelling, vocabulary/synonyms:
 ```json
@@ -23,7 +23,7 @@ Minimum 20 items. Types: letter-to-picture matching (first letter of a shown obj
   { "id": "m002", "type": "synonym", "prompt": "Which word means 'happy'?", "answerOptions": ["sad","glad","mad"], "correct": "glad" }
 ]
 ```
-Minimum 20 items. Types: simple spelling (3-5 letter words), synonym matching, basic vocabulary ("which word means...").
+Minimum 40 items. Types: simple spelling (3-5 letter words), synonym matching, basic vocabulary ("which word means...").
 
 Schema fields: `id`, `type`, `prompt`, `answerOptions`, `correct`, optional `asset`. Same shape as Number Quest's content schema deliberately, to maximize code reuse on the rendering/answer-checking side.
 
