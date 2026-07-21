@@ -35,7 +35,7 @@
   {
     "id": "m004",
     "type": "arithmetic",
-    "prompt": "245 + 178 = ?",
+    "prompt": " 245\n+178\n----\n   ?",
     "answerOptions": [
       413,
       423,
@@ -46,7 +46,7 @@
   {
     "id": "m005",
     "type": "arithmetic",
-    "prompt": "512 - 247 = ?",
+    "prompt": " 512\n-247\n----\n   ?",
     "answerOptions": [
       255,
       265,
@@ -57,7 +57,7 @@
   {
     "id": "m006",
     "type": "arithmetic",
-    "prompt": "298 + 156 = ?",
+    "prompt": " 298\n+156\n----\n   ?",
     "answerOptions": [
       444,
       454,
@@ -79,7 +79,7 @@
   {
     "id": "m008",
     "type": "arithmetic",
-    "prompt": "456 - 189 = ?",
+    "prompt": " 456\n-189\n----\n   ?",
     "answerOptions": [
       247,
       267,
@@ -112,7 +112,7 @@
   {
     "id": "m011",
     "type": "triple_addition",
-    "prompt": "123 + 145 + 98 = ?",
+    "prompt": " 123\n+145\n+ 98\n----\n   ?",
     "answerOptions": [
       366,
       365,
@@ -123,7 +123,7 @@
   {
     "id": "m012",
     "type": "triple_addition",
-    "prompt": "234 + 156 + 89 = ?",
+    "prompt": " 234\n+156\n+ 89\n----\n   ?",
     "answerOptions": [
       479,
       480,
@@ -134,7 +134,7 @@
   {
     "id": "m013",
     "type": "triple_addition",
-    "prompt": "178 + 267 + 145 = ?",
+    "prompt": " 178\n+267\n+145\n----\n   ?",
     "answerOptions": [
       590,
       589,
@@ -156,7 +156,7 @@
   {
     "id": "m015",
     "type": "triple_addition",
-    "prompt": "289 + 134 + 245 = ?",
+    "prompt": " 289\n+134\n+245\n----\n   ?",
     "answerOptions": [
       668,
       669,
@@ -178,7 +178,7 @@
   {
     "id": "m017",
     "type": "arithmetic",
-    "prompt": "734 - 289 = ?",
+    "prompt": " 734\n-289\n----\n   ?",
     "answerOptions": [
       425,
       445,
@@ -211,7 +211,7 @@
   {
     "id": "m020",
     "type": "arithmetic",
-    "prompt": "567 + 234 = ?",
+    "prompt": " 567\n+234\n----\n   ?",
     "answerOptions": [
       781,
       801,
@@ -257,7 +257,7 @@
   {
     "id": "m024",
     "type": "arithmetic",
-    "prompt": "345 + 289 = ?",
+    "prompt": " 345\n+289\n----\n   ?",
     "answerOptions": [
       614,
       634,
@@ -268,7 +268,7 @@
   {
     "id": "m025",
     "type": "triple_addition",
-    "prompt": "167 + 289 + 234 = ?",
+    "prompt": " 167\n+289\n+234\n----\n   ?",
     "answerOptions": [
       690,
       689,
@@ -302,7 +302,7 @@
   {
     "id": "m028",
     "type": "arithmetic",
-    "prompt": "678 - 234 = ?",
+    "prompt": " 678\n-234\n----\n   ?",
     "answerOptions": [
       414,
       444,
@@ -347,7 +347,7 @@
   {
     "id": "m032",
     "type": "arithmetic",
-    "prompt": "623 - 348 = ?",
+    "prompt": " 623\n-348\n----\n   ?",
     "answerOptions": [
       265,
       275,
@@ -358,7 +358,7 @@
   {
     "id": "m033",
     "type": "triple_addition",
-    "prompt": "145 + 267 + 198 = ?",
+    "prompt": " 145\n+267\n+198\n----\n   ?",
     "answerOptions": [
       600,
       610,
@@ -392,7 +392,7 @@
   {
     "id": "m036",
     "type": "arithmetic",
-    "prompt": "789 - 456 = ?",
+    "prompt": " 789\n-456\n----\n   ?",
     "answerOptions": [
       323,
       333,
@@ -426,7 +426,7 @@
   {
     "id": "m039",
     "type": "triple_addition",
-    "prompt": "176 + 289 + 154 = ?",
+    "prompt": " 176\n+289\n+154\n----\n   ?",
     "answerOptions": [
       609,
       619,
@@ -448,7 +448,7 @@
   {
     "id": "m041",
     "type": "arithmetic",
-    "prompt": "356 + 289 = ?",
+    "prompt": " 356\n+289\n----\n   ?",
     "answerOptions": [
       635,
       645,
@@ -459,7 +459,7 @@
   {
     "id": "m042",
     "type": "arithmetic",
-    "prompt": "842 - 356 = ?",
+    "prompt": " 842\n-356\n----\n   ?",
     "answerOptions": [
       476,
       486,
@@ -492,7 +492,7 @@
   {
     "id": "m045",
     "type": "triple_addition",
-    "prompt": "213 + 156 + 187 = ?",
+    "prompt": " 213\n+156\n+187\n----\n   ?",
     "answerOptions": [
       546,
       556,
@@ -503,7 +503,7 @@
   {
     "id": "m046",
     "type": "arithmetic",
-    "prompt": "489 + 267 = ?",
+    "prompt": " 489\n+267\n----\n   ?",
     "answerOptions": [
       746,
       756,
@@ -537,7 +537,7 @@
   {
     "id": "m049",
     "type": "arithmetic",
-    "prompt": "912 - 345 = ?",
+    "prompt": " 912\n-345\n----\n   ?",
     "answerOptions": [
       557,
       567,
@@ -559,7 +559,7 @@
   {
     "id": "m051",
     "type": "triple_addition",
-    "prompt": "198 + 245 + 167 = ?",
+    "prompt": " 198\n+245\n+167\n----\n   ?",
     "answerOptions": [
       600,
       610,
@@ -593,7 +593,7 @@
   {
     "id": "m054",
     "type": "arithmetic",
-    "prompt": "378 + 456 = ?",
+    "prompt": " 378\n+456\n----\n   ?",
     "answerOptions": [
       824,
       834,
@@ -615,7 +615,7 @@
   {
     "id": "m056",
     "type": "triple_addition",
-    "prompt": "245 + 178 + 213 = ?",
+    "prompt": " 245\n+178\n+213\n----\n   ?",
     "answerOptions": [
       626,
       636,
@@ -626,7 +626,7 @@
   {
     "id": "m057",
     "type": "arithmetic",
-    "prompt": "567 - 289 = ?",
+    "prompt": " 567\n-289\n----\n   ?",
     "answerOptions": [
       268,
       278,
@@ -671,7 +671,7 @@
   {
     "id": "m061",
     "type": "arithmetic",
-    "prompt": "723 - 456 = ?",
+    "prompt": " 723\n-456\n----\n   ?",
     "answerOptions": [
       257,
       267,
@@ -682,7 +682,7 @@
   {
     "id": "m062",
     "type": "triple_addition",
-    "prompt": "156 + 234 + 289 = ?",
+    "prompt": " 156\n+234\n+289\n----\n   ?",
     "answerOptions": [
       669,
       679,
@@ -723,5 +723,115 @@
       622
     ],
     "correct": 612
+  },
+  {
+    "id": "m066",
+    "type": "arithmetic",
+    "prompt": " 687\n-349\n----\n   ?",
+    "answerOptions": [
+      328,
+      338,
+      348
+    ],
+    "correct": 338
+  },
+  {
+    "id": "m067",
+    "type": "arithmetic",
+    "prompt": " 419\n+356\n----\n   ?",
+    "answerOptions": [
+      765,
+      775,
+      785
+    ],
+    "correct": 775
+  },
+  {
+    "id": "m068",
+    "type": "arithmetic",
+    "prompt": " 854\n-476\n----\n   ?",
+    "answerOptions": [
+      368,
+      378,
+      388
+    ],
+    "correct": 378
+  },
+  {
+    "id": "m069",
+    "type": "arithmetic",
+    "prompt": " 263\n+549\n----\n   ?",
+    "answerOptions": [
+      802,
+      812,
+      822
+    ],
+    "correct": 812
+  },
+  {
+    "id": "m070",
+    "type": "arithmetic",
+    "prompt": " 731\n-458\n----\n   ?",
+    "answerOptions": [
+      263,
+      273,
+      283
+    ],
+    "correct": 273
+  },
+  {
+    "id": "m071",
+    "type": "arithmetic",
+    "prompt": " 418\n+267\n----\n   ?",
+    "answerOptions": [
+      675,
+      685,
+      695
+    ],
+    "correct": 685
+  },
+  {
+    "id": "m072",
+    "type": "arithmetic",
+    "prompt": " 925\n-638\n----\n   ?",
+    "answerOptions": [
+      277,
+      287,
+      297
+    ],
+    "correct": 287
+  },
+  {
+    "id": "m073",
+    "type": "arithmetic",
+    "prompt": " 347\n+468\n----\n   ?",
+    "answerOptions": [
+      805,
+      815,
+      825
+    ],
+    "correct": 815
+  },
+  {
+    "id": "m074",
+    "type": "arithmetic",
+    "prompt": " 612\n-285\n----\n   ?",
+    "answerOptions": [
+      317,
+      327,
+      337
+    ],
+    "correct": 327
+  },
+  {
+    "id": "m075",
+    "type": "arithmetic",
+    "prompt": " 529\n+274\n----\n   ?",
+    "answerOptions": [
+      793,
+      803,
+      813
+    ],
+    "correct": 803
   }
 ]
